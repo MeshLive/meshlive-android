@@ -116,6 +116,15 @@ No accounts, no ads, no analytics, no servers. Calls and streams are encrypted, 
 
 ### For contributors
 
+New to the code? Read [Architecture](docs/dev/architecture.md) first, then a few [decision records](docs/dev/decisions/README.md) for what was measured and why. Good first files, each self-contained with its own tests:
+
+- [`LinkRateController.kt`](app/src/main/java/com/example/bluetoothtest/LinkRateController.kt): sets each link's video rate from what that link actually delivers
+- [`MediaPlayoutClock.kt`](app/src/main/java/com/example/bluetoothtest/MediaPlayoutClock.kt): the receiver's playout delay, which grows and shrinks with the link's jitter
+- [`CallVideoFragments.kt`](app/src/main/java/com/example/bluetoothtest/CallVideoFragments.kt): splits large call video frames so the voice does not wait behind them
+- [`PrivateCallRelayChain.kt`](app/src/main/java/com/example/bluetoothtest/PrivateCallRelayChain.kt): how a phone agrees to carry a call for others while seeing only its two neighbours
+- [`RelayChildHealthPolicy.kt`](app/src/main/java/com/example/bluetoothtest/RelayChildHealthPolicy.kt): when a relay hands off a viewer whose link cannot keep up, so it can find another route
+- [`DeviceFamilyPolicy.kt`](app/src/main/java/com/example/bluetoothtest/DeviceFamilyPolicy.kt): fixes for phone families, each with its sources, evidence and an off switch
+
 | Document | What it covers |
 | --- | --- |
 | [Contributing](CONTRIBUTING.md) | How to report a bug or a device result and send a change |

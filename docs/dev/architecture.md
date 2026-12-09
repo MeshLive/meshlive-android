@@ -30,7 +30,7 @@ Some words used throughout:
 - [Private calls and intercom](#private-calls-and-intercom)
 - [Identity and encryption (high level)](#identity-and-encryption-high-level)
 - [Store-and-forward messages (Experimental)](#store-and-forward-messages-experimental)
-- [Audio-only live (Experimental)](#audio-only-live-experimental)
+- [Audio-only live](#audio-only-live)
 - [Offline app sharing](#offline-app-sharing)
 - [Device-family policy registry](#device-family-policy-registry)
 - [Background, lifecycle and power](#background-lifecycle-and-power)
@@ -449,7 +449,7 @@ See [protocol reference](protocol/README.md), "Store-and-forward messages", and 
 - *Thread* (`ThreadScreen`, `view_thread`): top bar (back, name with verified check, "Nearby" or "Not nearby", voice, video, more), a banner for the link state, the message list, the composer. Yours are raised-surface bubbles on the right, theirs plain-surface on the left, with date separators and an unread marker; a tap on a bubble's glyph shows its sentence ("Delivered to Rahul, 14:00"). The states are the engine's: Waiting, Sending, Delivered, Downloaded, Read, and Not sent with Retry (`MessagingV2Engine.retry` seals the message again from its words or from the copy the vault keeps). A file is a card (type icon, name, size) with Download, Cancel, Open, Save or Show picture as `FileActionPolicy` allows; a picture is decoded only after a tap. The banner covers `ConversationLinkState`: not a contact or card pending (Add contact, Compare), keys changed (Compare, Accept new keys after a confirmation, Dismiss; the composer stays off), and an older peer app. The composer has a text field, an attach sheet (Photo or video with "Send original", File) and a microphone that records a voice note while held (slide left to cancel; AAC in MP4, two minutes). The info sheet holds the conversation's disappearing timer and read-receipt choice (`ThreadSettings`, sealed), the contact actions, the safety-number comparison and Delete conversation. Opening the thread is `ChatPresence.threadOpened`; leaving it, or pausing the app, is `threadClosed` and revokes every open grant of the conversation. The window is `FLAG_SECURE` while the thread shows (a DEBUG launch with `test_allow_screenshots` is exempt).
 - *Structure:* everything the screens show is built by pure code in `MessagingV2ThreadModel.kt` (row text, glyph mapping, banners and composer state, file cards, the list with separators), over a `ThreadText` that reads string resources by name (`strings_messaging_v2_ui.xml`), so the JVM tests check the real words. Settings > Privacy gains "Read receipts" (off) and "Download files automatically" (up to 8 MB) when the switch is on (`MessagingV2PrivacyRows`, `MessagingV2Options`).
 
-## Audio-only live (Experimental)
+## Audio-only live
 
 On by default since 2026-10-17 (`AudioLiveFeatureDefaults.ENABLED`; no Settings switch, `test_audio_live=false` is the off arm). A radio is a stream kind of its own, not
 video with the camera off. Wire rules: [protocol reference](protocol/README.md) "Experimental audio-only live streams"; reasons and
