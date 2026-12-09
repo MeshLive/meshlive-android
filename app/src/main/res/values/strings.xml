@@ -171,7 +171,7 @@
     <string name="relay_helping_text">Helping a call nearby</string>
     <string name="relay_stop_action">Stop</string>
     <string name="experimental_relayed_calls">Relayed calls (beta)</string>
-    <string name="experimental_relayed_calls_description">Experimental. Let nearby phones help carry private calls further. Helping phones can see which phones connect and when, but can\'t hear or watch calls. Some privacy settings limit compatibility. Helping pauses below 20% battery unless charging, and in Battery Saver. Your own calls and streams take priority.</string>
+    <string name="experimental_relayed_calls_description" formatted="false">Experimental. Let nearby phones help carry private calls further. Helping phones can see which phones connect and when, but can\'t hear or watch calls. Some privacy settings limit compatibility. Helping pauses below 20% battery unless charging, and in Battery Saver. Your own calls and streams take priority.</string>
     <string name="relayed_calls_help">Relay calls for others</string>
     <string name="relayed_calls_consent">Accept relayed calls</string>
     <string name="relayed_calls_prompt_title">Relayed calls</string>

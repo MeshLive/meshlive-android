@@ -16,8 +16,8 @@
     <string name="feat_pc_streams">电脑直播（实验）</string>
     <string name="feat_pc_streams_description">开启“查找电脑”后，允许计算机加入你的直播，并显示来自计算机的直播。需要一台能接收较长蓝牙通告的手机。身份校验和加密保持不变。</string>
     <string name="feat_find_pcs_description">同时搜索 Windows 电脑发出的简短通告，让运行 MeshLive 的电脑出现在通话列表中。搜索会多用一项扫描过滤条件并监听更长的广播，仅在蓝牙支持这些的手机上生效。需要开启通话 ID 轮换。你自己的通告和所有安全检查保持不变。</string>
-    <string name="feat_share_app_nearby">在“帮助”中显示“在附近分享应用”</string>
-    <string name="feat_share_app_nearby_description">在“帮助”中加入“在附近分享应用”。这台手机会自建 Wi-Fi Direct 网络和下载页面，并显示两个二维码，另一台手机扫描后即可加入并在无网络情况下下载应用。10 分钟后自动停止；直播或通话进行时无法启动，因为 Wi-Fi Direct 会拖慢蓝牙。</string>
+    <string name="feat_share_app_nearby">在“关于与更新”中显示“在附近分享应用”</string>
+    <string name="feat_share_app_nearby_description">在设置的“关于与更新”中加入“在附近分享应用”。这台手机会自建 Wi-Fi Direct 网络和下载页面，并显示两个二维码，另一台手机扫描后即可加入并在无网络情况下下载应用。10 分钟后自动停止；直播或通话进行时无法启动，因为 Wi-Fi Direct 会拖慢蓝牙。</string>
     <string name="feat_native_opus">带丢包恢复的通话音频</string>
     <string name="feat_native_opus_description">通话使用内置的 Opus 语音编解码器，按语音优化，并在丢包时进行纠错和补偿。对方手机无需任何改动。会多占一点处理器时间；如果该库无法启动，通话会回退到手机自带编码。对更改之后发起的通话生效。</string>
     <string name="feat_bmh3">对陌生人隐藏我的 ID</string>
