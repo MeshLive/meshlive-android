@@ -1,10 +1,15 @@
 # CodeQL code scanning.
 #
-# Java/Kotlin runs with `build-mode: none`: CodeQL reads the sources without compiling them. A full build
-# of this project needs the Android SDK, NDK 28.2.13676358, CMake, Perl and two downloaded native source
-# trees (libaom, libopus), which is too heavy and fragile for a free CI runner, and the scan only needs the
-# Kotlin/Java app code. Consequence: the C/C++ native code (libaom/libopus bridge) is NOT analysed, and
-# `none` mode has less precise data flow than a built analysis. Python (host tools) is scanned too.
+# Java/Kotlin runs with `build-mode: manual`. The app is Kotlin (about 1,200 Kotlin files, no Java), and CodeQL's
+# buildless `none` mode does not support Kotlin: with it every run failed with "could not process any of it using
+# the 'none' build mode". CodeQL needs to watch the Kotlin compiler run, so the job compiles the app's Kotlin
+# (`:app:compileGithubDebugKotlin`, the github distribution flavour, debug build) and nothing else.
+# That compile does not need the native C/C++ build: the NDK, CMake, Perl and the two downloaded native source
+# trees (libaom, libopus) are only used by the externalNativeBuild tasks, which this command does not reach.
+# Consequences: the C/C++ native code (libaom/libopus bridge) is NOT analysed; the fdroid and play flavours'
+# small source sets are not compiled in this job. Python (host tools) is scanned from source.
+# Gradle flags: `--no-daemon`, `kotlin.compiler.execution.strategy=in-process` and `--no-build-cache` keep every
+# compile inside the traced build process and stop Gradle from replaying cached outputs, which CodeQL cannot see.
 # If a repository-level "default setup" for code scanning is ever enabled, disable it first: the two
 # configurations conflict.
 name: CodeQL
@@ -24,6 +29,7 @@ jobs:
   analyze:
     name: Analyze (${{ matrix.language }})
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     permissions:
       security-events: write  # upload results
       contents: read
@@ -33,7 +39,7 @@ jobs:
       matrix:
         include:
           - language: java-kotlin
-            build-mode: none
+            build-mode: manual
           - language: python
             build-mode: none
     steps:
@@ -42,11 +48,29 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Set up JDK 21
+        if: matrix.build-mode == 'manual'
+        uses: actions/setup-java@be666c2fcd27ec809703dec50e508c2fdc7f6654 # v5.2.0
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Accept Android SDK licences
+        if: matrix.build-mode == 'manual'
+        run: yes | "${ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+
       - name: Initialize CodeQL
         uses: github/codeql-action/init@24c54180a607b1449ed407dd24f251e4e9147c8d # v4.38.3
         with:
           languages: ${{ matrix.language }}
           build-mode: ${{ matrix.build-mode }}
+
+      - name: Compile the Kotlin app code (no native build)
+        if: matrix.build-mode == 'manual'
+        run: >
+          ./gradlew --no-daemon --no-build-cache
+          -Pkotlin.compiler.execution.strategy=in-process
+          :app:compileGithubDebugKotlin
 
       - name: Analyze
         uses: github/codeql-action/analyze@24c54180a607b1449ed407dd24f251e4e9147c8d # v4.38.3
