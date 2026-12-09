@@ -224,6 +224,37 @@ dependencyLocking {
     lockAllConfigurations()
 }
 
+// Build tools' own libraries. AGP resolves the lint tool (`androidLintTool`) and the connected-test platform (UTP:
+// `unified-test-platform-*`, `_internal-unified-test-platform-*` up to AGP 8.13) from configurations of their own,
+// never from the app's compile or runtime classpaths. Their libraries have known advisories (OSV) in the versions AGP
+// requests; this raises them to the patched releases in gradle/libs.versions.toml (bundle buildtool-patched; the root
+// build.gradle.kts does the same for the plugin classpath). A resolution rule, because AGP's own configurations take
+// no declarations; it only raises a version, never lowers one. Netty modules move together within 4.1, so UTP's gRPC
+// keeps one Netty release.
+configurations.configureEach {
+    if (name != "androidLintTool" && !name.contains("unified-test-platform")) return@configureEach
+    val patched = libs.bundles.buildtool.patched.get()
+        .associate { it.module.toString() to it.versionConstraint.requiredVersion!! }
+    val netty = libs.versions.buildToolNetty.get()
+    // Numeric release parts only ("33.4.0-jre" -> 33, 4, 0), which is enough for the release lines patched here.
+    val parts = { v: String -> Regex("\\d+").findAll(v.substringBefore('-')).map { it.value.toInt() }.toList() }
+    val isLower = { requested: String, target: String ->
+        val a = parts(requested)
+        val b = parts(target)
+        (0 until maxOf(a.size, b.size)).map { (a.getOrNull(it) ?: 0).compareTo(b.getOrNull(it) ?: 0) }
+            .firstOrNull { it != 0 }?.let { it < 0 } ?: false
+    }
+    resolutionStrategy.eachDependency {
+        val version = requested.version ?: return@eachDependency
+        val target = if (requested.group == "io.netty" && version.startsWith("4.1.")) netty
+            else patched["${requested.group}:${requested.name}"] ?: return@eachDependency
+        if (isLower(version, target)) {
+            useVersion(target)
+            because("Known advisories (OSV) in the version the build tool requests; build-only configuration")
+        }
+    }
+}
+
 dependencies {
 
     implementation(libs.androidx.core.ktx)

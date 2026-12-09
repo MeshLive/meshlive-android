@@ -761,10 +761,15 @@ Extra notes for the build steps in [building.md](building.md).
   configuration) lock resolved versions. To change a version, update them together: (1) for Gradle, change
   `distributionUrl` and set `distributionSha256Sum` to the official `.sha256` for that distribution; (2) for
   dependencies, edit `gradle/libs.versions.toml` and run
-  `./gradlew --no-configuration-cache --write-locks --write-verification-metadata sha256 help :app:assembleGithubDebug :app:assembleFdroidDebug :app:assembleGithubRelease :app:assembleFdroidRelease :app:testDebugUnitTest`
-  (add any other task you run, because tools such as AAPT2 and lint are resolved only when their task runs; a new
+  `./gradlew --no-configuration-cache --write-locks --write-verification-metadata sha256 help :app:dependencies :app:assembleGithubDebug :app:assembleFdroidDebug :app:assembleGithubRelease :app:assembleFdroidRelease :app:testDebugUnitTest`
+  (`:app:dependencies` locks every configuration and drops ones that no longer exist; add any other task you run,
+  for example `:app:lintReportGithubDebug`, because tools such as AAPT2 and lint are resolved only when their task runs; a new
   Android Gradle Plugin needs the command on each OS or the published checksums added by hand); (3) review the lockfile
-  and verification diff and confirm an `--offline` build.
+  and verification diff and confirm an `--offline` build. The plugin's own libraries (its classpath and its lint tool)
+  are raised to patched releases by the `buildtool-patched` bundle in `gradle/libs.versions.toml`: a constraint in the
+  root `build.gradle.kts` and an upgrade-only resolution rule in `app/build.gradle.kts`, neither of which reaches the
+  app's compile or runtime classpaths. After a plugin update, check those versions against OSV again and drop the
+  entries the plugin already satisfies.
 - **Release logging.** `proguard-release-logs.pro` applies to the minified release build only: R8 removes
   `Log.v/d/i`, so release logcat keeps warnings and errors, and no device-identifying line. Debug builds keep every
   line, including `BENCHMARK` lines.

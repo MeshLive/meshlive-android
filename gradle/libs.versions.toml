@@ -10,6 +10,18 @@ activity = "1.8.0"
 constraintlayout = "2.2.2"
 cameraViewfinder = "1.6.1"
 zxingAndroidEmbedded = "4.3.0"
+# Build tools' own libraries, never in the app: patched releases for known advisories (OSV) in the versions the
+# Android Gradle Plugin's classpath, its lint tool and its connected-test platform request. Applied by the root
+# build.gradle.kts (plugin classpath) and app/build.gradle.kts (lint, test platform); see bundle buildtool-patched.
+# Drop an entry once the plugin requests a patched version itself.
+buildToolGuava = "33.7.2-jre"
+buildToolBouncyCastle = "1.85"
+buildToolJdom2 = "2.0.6.1"
+buildToolJose4j = "0.9.6"
+buildToolCommonsLang3 = "3.18.0"
+buildToolHttpClient = "4.5.14"
+buildToolProtobuf = "3.25.5"
+buildToolNetty = "4.1.137.Final"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -22,6 +34,25 @@ androidx-activity = { group = "androidx.activity", name = "activity", version.re
 androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
 zxing-android-embedded = { group = "com.journeyapps", name = "zxing-android-embedded", version.ref = "zxingAndroidEmbedded" }
 androidx-camera-viewfinder-view = { group = "androidx.camera.viewfinder", name = "viewfinder-view", version.ref = "cameraViewfinder" }
+buildtool-guava = { group = "com.google.guava", name = "guava", version.ref = "buildToolGuava" }
+buildtool-bcprov = { group = "org.bouncycastle", name = "bcprov-jdk18on", version.ref = "buildToolBouncyCastle" }
+buildtool-bcpkix = { group = "org.bouncycastle", name = "bcpkix-jdk18on", version.ref = "buildToolBouncyCastle" }
+buildtool-bcutil = { group = "org.bouncycastle", name = "bcutil-jdk18on", version.ref = "buildToolBouncyCastle" }
+buildtool-jdom2 = { group = "org.jdom", name = "jdom2", version.ref = "buildToolJdom2" }
+buildtool-jose4j = { group = "org.bitbucket.b_c", name = "jose4j", version.ref = "buildToolJose4j" }
+buildtool-commons-lang3 = { group = "org.apache.commons", name = "commons-lang3", version.ref = "buildToolCommonsLang3" }
+buildtool-httpclient = { group = "org.apache.httpcomponents", name = "httpclient", version.ref = "buildToolHttpClient" }
+buildtool-protobuf-java = { group = "com.google.protobuf", name = "protobuf-java", version.ref = "buildToolProtobuf" }
+buildtool-protobuf-java-util = { group = "com.google.protobuf", name = "protobuf-java-util", version.ref = "buildToolProtobuf" }
+buildtool-protobuf-kotlin = { group = "com.google.protobuf", name = "protobuf-kotlin", version.ref = "buildToolProtobuf" }
+
+[bundles]
+# Raised only where already present, and only in the build-only configurations named above.
+buildtool-patched = [
+    "buildtool-guava", "buildtool-bcprov", "buildtool-bcpkix", "buildtool-bcutil", "buildtool-jdom2", "buildtool-jose4j",
+    "buildtool-commons-lang3", "buildtool-httpclient", "buildtool-protobuf-java", "buildtool-protobuf-java-util",
+    "buildtool-protobuf-kotlin",
+]
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }

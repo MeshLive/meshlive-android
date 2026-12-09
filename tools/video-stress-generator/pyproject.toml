@@ -7,7 +7,7 @@ name = "video-stress-generator"
 version = "0.2.0"
 description = "Deterministic native SDR stress inputs and exact I420 references"
 requires-python = ">=3.11"
-dependencies = ["numpy>=2.0,<3", "Pillow>=11,<12"]
+dependencies = ["numpy>=2.0,<3", "Pillow>=13,<14"]
 license = {file = "LICENSE"}
 
 [project.optional-dependencies]
