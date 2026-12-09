@@ -10,7 +10,7 @@ Every item has one of three status levels, used throughout this page:
 
 **Today's limits.** In our measurements a Bluetooth link between two phones carries roughly 150-900 kbps. That is
 enough for voice and for small video at about 15 frames per second, but not for group video. Group calls are designed
-only, not built. Wi-Fi (Wi-Fi Aware / Wi-Fi Direct) is the next transport; it is designed, not built.
+only, not built. Wi-Fi (Wi-Fi Aware / Wi-Fi Direct) is the next transport; it is coded behind default-off switches (Experimental).
 
 Two more labels are used:
 
@@ -30,7 +30,7 @@ Nothing here is a promise or a schedule. Contributions are welcome on any item; 
 | 5 | Design A: store-and-forward messages | Built (v1), off by default; JVM-tested only | Yes |
 | 6 | Design B: group calls | Designed, not built | Yes |
 | 7 | Design C: relayed private calls | Built (first slice), off by default: Settings > Experiments "Relayed calls (beta)" | Yes |
-| 8 | Design D: dual listening | Built, off by default (Experimental): Settings > Advanced "Listen on both links" | Yes |
+| 8 | Design D: dual listening | Built, off by default (Experimental; no Settings switch since 2026-11-04, DEBUG `test_dual_listening`) | Yes |
 | 9 | Design E: uniform adverts | Designed, not built | Yes |
 | 10 | Design F: BMH3 handshake and pseudonyms | Built; on by default since 0.2.0-beta | Yes |
 | 11 | Bluetooth headsets | Deliberately excluded; open question | No |
@@ -90,7 +90,7 @@ Open across every phone combination that uses the affected behaviour. The benchm
 - **Relayed viewers hold seconds of media.** Viewers behind a relay held 2.7-7.5 s (direct 250-345 ms). `test_relay_pace_head` (default on) and Experimental `test_relay_pace_lead_cap` need a one-build phone A/B, and a policy for a relay link slower than the stream.
 - **Relay dual-role scheduling.** Parent and child LE links keep a fixed phase and some phases never complete on the M31. `test_relay_child_stall_guard` (default on) and Experimental `test_relay_upstream_dck` need an HCI-snoop A/B on both relay candidates.
 - **Call speech behind video writes.** Fragments with speech-led playout are on for direct GATT calls. Open: A/V offset, sender CPU and battery on the M31, a third repeat, the A15s over CoC, an HCI check of audio between fragments.
-- **One short link gap adds lasting call delay.** After a single 0.5 s gap in received media the shared call playout delay grows by about 300 ms (late audio keeps the full range; speech-led playout caps only video) and the call shrink starts 10 s later at 1 ms per 100 ms, so the conversation runs about 0.3 s later for some 40 s. Candidate, Experimental and default off: a faster call-only recovery after one isolated gap that catches up through silent audio frames and earlier video scheduling, never time-stretching speech; measure added delay, audio gaps and freezes in an A/B.
+- **One short link gap adds lasting call delay.** After a single 0.5 s gap in received media the shared call playout delay grows by about 300 ms (late audio keeps the full range; speech-led playout caps only video) and the call shrink starts 10 s later at 1 ms per 100 ms, so the conversation runs about 0.3 s later for some 40 s. A faster call-only recovery after one isolated gap, which catches up through silent audio frames and earlier video scheduling and never time-stretches speech, is on since 2026-11-12, promoted on mechanism ([switches.md](switches.md) "Call fast recovery after one late burst"); left: measure added delay, audio gaps and freezes in an A/B with enough calls per arm for an outcome claim.
 - **A stranger dialled at their ID rotation is not found.** A dial made within a few seconds of the callee's 15-minute rotating-ID boundary waits for the old ID, and an unrecognised peer cannot be followed to its new ID by design; the callee is also silent for about 3 s while it restarts its advert. Candidates (privacy review first): shorten the restart silence, tell the caller "their ID just changed, tap them again", or a brief overlap of old and new adverts if the review finds it adds no linkage beyond the visible handover.
 - **Visible age of the last received frame.** `test_viewer_frame_age` (default off) needs a relay loss/rejoin phone test; a clock-synced end-to-end age needs a protocol design.
 - **Stream link role reversal (design review required).** A busy-peripheral relay cannot always connect out to its advertising child; the root fix is the child connecting as central. Wait for the dual-role A/B, then write the PROTOCOL design.
@@ -137,9 +137,9 @@ The full design texts are in [decisions](decisions/README.md), "Design records".
 - **Switch register audit, open items (2026-10-27).** The overlaps B1-B13 and the simplifications F3 (one relay-child recovery policy), F4 (one pacer seed policy and one per-child queue policy) and F9 (split `scan_recovery`) are design items and are not implemented; the reasons are in DECISIONS "Known interactions". F6 (feature catalog) and B14-B16 are done. Also left: rerun the invalid setup-retry A/B after `test_reset_learned_state`, and analyse or rerun the blank-frame A/B.
 - **Per-chunk integrity for GATT relays (design review required; wire change).** A MediaTek phone relaying a call over GATT changes single bytes inside queued notifications; the record's AEAD check then fails and the hop desyncs. Build 4 keeps MediaTek helpers on LE CoC (DeviceFamilyPolicy `mediatek-call-relay-gatt-helper-off`). The lasting fix: a per-chunk integrity check on GATT media chunks, so a corrupted chunk is detected where it arrives and re-requested through the existing GR1 gap request (Design GR) instead of failing the whole record. Left: a design with PROTOCOL wire rules and its review, then the MediaTek GATT middle A/B (A15s, Xiaomi) with the policy switched off.
 - **Bluetooth headsets.** Never selected as call output (protective default, not a measured limit). Left: measure what a headset costs a live call per stack and transport, then maybe an Experimental labelled opt-in scoped by a device-family entry.
-- **Distribution and field reports.** Real phone screenshots in `fastlane/`, the F-Droid and IzzyOnDroid inclusion requests, and a fuller Export diagnostics block built from bounded in-memory records ([architecture.md](architecture.md#diagnostics-block-contract-for-export-diagnostics)). Google Play is not started.
-- **iPhone interoperability (design review required).** Compact discovery is coded behind `test_ios_compact_discovery`; the iOS client is in MeshLive/meshlive-ios. Left: every reference phone finding an iPhone's offers with the switch on, with `scan_stats` evidence of controller versus host filtering. Optional H.264 (`test_h264_codec`) is now part of Design HC (draft, below). Before the iOS port of in-call link renewal (Design SR): check that the iOS end-to-end hello never sets transport-mask bit 4 (`0x10`, the renewal capability), which is not verifiable from this repository.
-- **Wi-Fi Direct / Aware bearer (design review required).** Designed and reviewed (Design WF, 2026-10-27); implementation next. Bluetooth stays for discovery and low-power control; Wi-Fi carries video when both phones support it. Optional, explicit, never a silent fallback. The design text is published together with the first implementation.
+- **Distribution and field reports.** The F-Droid inclusion request and a fuller Export diagnostics block built from bounded in-memory records ([architecture.md](architecture.md#diagnostics-block-contract-for-export-diagnostics)).
+- **iPhone interoperability (design review required).** Compact discovery ("Find iPhones") is on by default since 2026-10-17 (DEBUG `test_ios_compact_discovery`); the iPhone and Mac client is in MeshLive/meshlive-apple. Left: every reference phone finding an iPhone's offers with the switch on, with `scan_stats` evidence of controller versus host filtering. Optional H.264 (`test_h264_codec`) is now part of Design HC (draft, below). Before the iOS port of in-call link renewal (Design SR): check that the iOS end-to-end hello never sets transport-mask bit 4 (`0x10`, the renewal capability), which is not verifiable from this repository.
+- **Wi-Fi Direct / Aware bearer (design review required).** Designed and reviewed (Design WF, 2026-10-27) and coded behind default-off switches ([switches.md](switches.md#wi-fi-carriers-and-wider-reach-design-wf-all-off-by-default)); left: the Wi-Fi quality ladder and the Wi-Fi Aware proof listed above. Bluetooth stays for discovery and low-power control; Wi-Fi carries video when both phones support it. Optional, explicit, never a silent fallback. The design text is published together with the first implementation.
 - **iOS/macOS parity of the 2026-10-21 UX work (user: "fix everywhere"):** your own generated name shown (Calls
   top line, Your name subtitle, incoming call/Meet), settings rows with the (i) inline after wrapped text and a divider
   between every row, value rows wrapping under the title, the plain-language copy audit (no political framing), Chats
@@ -148,9 +148,10 @@ The full design texts are in [decisions](decisions/README.md), "Design records".
   public address and CoreBluetooth gives apps no control, so a Mac is recognisable over time (documented in privacy.md
   and devices.md). Optional Mac-only idea, not built: an "Advertise only while the window is open" switch (default
   off) to shrink exposure windows.
-- **Windows Watch and Go live (Design QV rev 4, gates W1/W2 passed 2026-10-21):** implement after the weekly usage
-  reset (design decision 2026-10-21: Play Store release first). Android serves PC viewers and sees PC streams behind
-  Find PCs; Windows uses one announcing provider switched by mode (F1).
+- **Windows Watch and Go live (Design QV rev 4, gates W1/W2 passed 2026-10-21):** built in the Windows app (beta).
+  Android serves PC viewers and sees PC streams behind the Experiments switches "Find PCs (experimental)" and "PC live
+  streams (experimental)", both off by default until their phone test; Windows uses one announcing provider switched
+  by mode (F1).
 - **Cross-platform parity of Android improvements (user request 2026-10-21; only wire/security rules must match, each
   platform gets its best native version).** Windows (in progress): copied-ID interleave rule, crash report on next
   launch (panic hook + native minidump), plain Bluetooth-restart guidance, leading blank camera frames, ring timeout /

@@ -54,6 +54,7 @@ So "partial" means "works, with measurable shortfalls" for most rows; it does no
 
 "Relay through one phone" means a livestream passed on by a viewer phone to a second viewer. In our multi-phone relay
 test on 8 October, viewers reached through a relay or a fan-out played at 0.9 to 7.6 frames per second. Relaying a
-private call is still a debug feature and is not available in normal use. All three transports (GATT, LE CoC and
+private call is an experiment, off unless you turn on Settings > Experiments > Relayed calls (beta), and is not in
+this table. All three transports (GATT, LE CoC and
 Classic) were exercised between these phones; a pass or fail for one phone pair does not carry over to other pairs.
 Detailed measurements are in [decisions](dev/decisions/README.md) and the benchmark data linked from this repository.

@@ -31,7 +31,7 @@ Example: call offer, version 2, RDI `ebd54dc065ec`, GATT, VP9, cost 0 = UUID `c8
 **Privacy.**
 
 - **No name.** `IsDiscoverable` stays false (`peripheral.rs:82`), so the friendly name never goes on air. The payload carries what an iPhone's compact advert carries and nothing more.
-- **Linkability: the open risk.** Rotating IDs are worthless if the advertising address is fixed. Windows does not expose the advertising address to apps, and the PC's outgoing connections arrived at the ASUS from the adapter's public address (ASUS logcat, win-userflow-20261019 asus-r3-noscan: `peer=...94:60` = public `44:38:e8:23:94:60`). If the GATT provider advert also uses the public address, the PC is trackable across epochs by its address, whatever RDI it shows.
+- **Linkability: the open risk.** Rotating IDs are worthless if the advertising address is fixed. Windows does not expose the advertising address to apps, and the PC's outgoing connections arrived at the ASUS from the adapter's public address (ASUS logcat, win-userflow-20261019 asus-r3-noscan: `peer=...94:60`, the adapter's public address). If the GATT provider advert also uses the public address, the PC is trackable across epochs by its address, whatever RDI it shows.
 - **Rule.** The PC advertises only if the unfiltered observer below shows a resolvable/random address that changes at least as often as Android's. Otherwise the feature stays off and the UI says why, the same fail-closed rule as Android's "Address reuse on legacy-only controllers". The bonded-phone residual (CF-PLAT-05) is unchanged.
 - **The 0xFFFF publisher form (item 4)** would add a second, non-connectable advert from possibly another address. It is not used.
 

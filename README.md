@@ -89,8 +89,8 @@ Bluetooth on its own reaches about 10 to 30 metres. MeshLive turns every phone r
 
 | Platform | Status |
 | --- | --- |
-| Android 10+ | Available: [Google Play](https://play.google.com/store/apps/details?id=io.github.meshlive.app), [GitHub releases](https://github.com/MeshLive/meshlive-android/releases/latest), [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/MeshLive/meshlive-android) |
-| iPhone (iOS 17+) | Available: [App Store](https://apps.apple.com/app/id6834136798) ([meshlive-apple](https://github.com/MeshLive/meshlive-apple)) |
+| Android 10+ | Beta: [Google Play](https://play.google.com/store/apps/details?id=io.github.meshlive.app), [GitHub releases](https://github.com/MeshLive/meshlive-android/releases/latest), [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/MeshLive/meshlive-android) |
+| iPhone (iOS 17+) | Available: [App Store](https://apps.apple.com/app/id6834136798) ([meshlive-apple](https://github.com/MeshLive/meshlive-apple)): calls, and watching or listening to livestreams; going live and passing streams on return in a later update |
 | Windows | Beta: [GitHub releases](https://github.com/MeshLive/meshlive-windows/releases/latest) (unsigned zip); Microsoft Store coming soon |
 | Mac | Coming soon to the Mac App Store; build from source meanwhile ([meshlive-apple](https://github.com/MeshLive/meshlive-apple)) |
 

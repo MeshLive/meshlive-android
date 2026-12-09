@@ -107,7 +107,7 @@ Outside the Android app:
 
 | Location | What it is |
 | --- | --- |
-| `receiver/`, `shared/` | A Windows C# receiver and the C# protocol code it shares with the file sender. |
+| `receiver/`, `shared/` | A legacy Windows C# test receiver (not the MeshLive Windows app) and the C# protocol code it shares with the file sender. |
 | `tools/` | Python host tools: benchmark harness, scoring, release tooling, policy report, diagnostics parser. `tools/BluetoothVideoFileSender/` is a separate C# project. |
 | `tools/video-stress-generator/` | A standalone test-video generator (MIT licensed). |
 | `benchmarks/` | Small reusable inputs and catalog definitions for the harness. |
@@ -317,8 +317,8 @@ MeshLive is a tree of hop-local relationships, not a routed network.
 
 - **One parent, direct children.** A viewer has one parent. A forwarding viewer offers **one** downstream child. A
   source may accept several direct viewers within its measured link budget. Each phone acts only on its parent and
-  its direct children. Forwarding is controlled by the Settings switch "Help pass streams and calls to others
-  nearby": on by default, it is re-evaluated at each join and pauses itself below 20% battery (not charging) or in
+  its direct children. Forwarding is controlled by the Settings switch "Relay video for others": on by
+  default, it is re-evaluated at each join and pauses itself below 20% battery (not charging) or in
   Battery Saver.
 - **What a forwarder does.** It authenticates its child with fresh link and endpoint handshakes, wraps the current
   media-open key in a `BFG1` grant that names the original source and stream, and copies upstream ciphertext
@@ -361,8 +361,10 @@ MeshLive is a tree of hop-local relationships, not a routed network.
   relayed or fanned-out leaves played at 0.9-7.6 FPS at 300 kbps. Short chains of low-rate video are realistic;
   long chains of high-rate video are not.
 - **Blind relay (debug).** A debug-only relay holds only adjacent-link keys and cannot open endpoint content. It
-  exists to test the trust model and to carry private calls; it has no multi-child user interface and static group
-  keys do not implement live revocation.
+  exists to test the trust model and to carry private calls in benchmark cases; it has no multi-child user interface
+  and static group keys do not implement live revocation. People use the Relayed calls (beta) experiment instead
+  (Settings > Experiments, off by default): a nearby phone carries the call's encrypted traffic on demand without
+  being able to open it.
 
 ## Private calls and intercom
 
@@ -650,7 +652,8 @@ confidence by itself).
 
 `receiver/` is a Windows C# receiver (Windows Bluetooth RFCOMM) that authenticates a phone, writes the stream to an
 `.ivf` capture and can play it. It implements the older video-only `BTV2` path, so current `BTV3` audio and normal
-discovery integration are unfinished; it is a development tool, not a finished desktop client. `shared/` holds the
+discovery integration are unfinished; it is a legacy development tool, not the MeshLive Windows app (the separate
+[meshlive-windows](https://github.com/MeshLive/meshlive-windows) project). `shared/` holds the
 C# implementation of the same handshakes and records, with an offline self-test
 (`dotnet run --project receiver/BluetoothVideoReceiver.csproj -- --self-test`). `tools/BluetoothVideoFileSender/`
 sends a prepared file to a phone for repeatable input.
@@ -663,12 +666,12 @@ sends a prepared file to a phone for repeatable input.
 
 For maintainers and packagers. Users: see [Install, update and verify](../user-guide.md#install-update-and-verify).
 
-- **Channels.** GitHub Releases (primary, signed APKs), F-Droid and IzzyOnDroid, and Google Play (the `play` flavour's
-  app bundle; being prepared, not yet published). Draft F-Droid
+- **Channels.** GitHub Releases (primary, signed APKs; Obtainium follows them) and Google Play (the `play` flavour's
+  app bundle) are published; F-Droid is not live yet. Draft F-Droid
   metadata: `distribution/fdroid/<applicationId>.yml`; IzzyOnDroid checklist: `distribution/izzyondroid-notes.txt`;
   store text and changelogs: `fastlane/metadata/android/en-US/` (`changelogs/<versionCode>.txt` is required for each
-  published APK code, and `make_release.py` refuses a release without them; `images/phoneScreenshots/` is empty until
-  real screenshots exist).
+  published APK code, and `make_release.py` refuses a release without them; `images/phoneScreenshots/` holds the
+  store screenshots).
 - **ABI split.** Release builds use `-PsplitAbis=true -PenableArmeabiV7a=true` (set by `make_release.py`; default
   off, so debug and benchmark builds stay one arm64 APK). Outputs: arm64-v8a, armeabi-v7a and optionally universal.
   `versionCode` in `app/build.gradle.kts` is the base; each APK's code is `base * 10 + digit` (universal 0,
@@ -792,9 +795,9 @@ fingerprint: individual blocking then requires a previously authenticated or sav
 
 ## Switches and experiments
 
-Behaviour that is not the plain default falls into four kinds: experiments that stay off until their phone tests pass, the losing arm of an A/B comparison kept for later comparison, optional features the user can turn on under Settings > Features, and DEBUG-only tunables used by the benchmark harness. The rule behind this (design rule, 2026-10-08/09): an experiment, or the losing arm of an A/B comparison, is kept, off by default and labelled Experimental, unless it is impossible by first principles. A "control arm" switch restores the previous behaviour exactly, so an A/B can run in either direction.
+Behaviour that is not the plain default falls into four kinds: experiments that stay off until their phone tests pass, the losing arm of an A/B comparison kept for later comparison, optional features the user can turn on in Settings, and DEBUG-only tunables used by the benchmark harness. The rule behind this (design rule, 2026-10-08/09): an experiment, or the losing arm of an A/B comparison, is kept, off by default and labelled Experimental, unless it is impossible by first principles. A "control arm" switch restores the previous behaviour exactly, so an A/B can run in either direction.
 
-How defaults work. Each promoted feature has one default constant (`CallFeatureDefaults`, `ConnectivityFeatureDefaults`, `ViewerFeatures`, `UpdateFeatureDefaults`; privacy features are on by default for user sessions since 0.2.0-beta) and, where it still has one, a switch in Settings (voice calls, ringback, camera pause at the ear, lock-screen calls, call notifications, names and titles and audio-only live have none since 2026-10-17). `FeatureCatalog` (pure Kotlin) holds each feature's id, preference key, default, benchmark extra and texts, and the Settings card is generated from it; `AppFeatures.registerAll` registers every spec, at process start and before each refresh, and one `features:` line logs the snapshot. An untouched switch follows the constant and an explicit choice sticks. One resolve rule (`FeatureCatalog.resolve`) serves every feature; the exceptions are options stated in the spec: a constant (no preference key, no Settings row), dependencies (`dependsOn`: the row greys out while one is off, for example Find PCs and stranger pseudonyms under rotating IDs), a benchmark default, aliases of an extra, an extra that decides in any DEBUG launch, and a stored choice that counts only while Manual settings is on (relayed calls).
+How defaults work. Each promoted feature has one default constant (`CallFeatureDefaults`, `ConnectivityFeatureDefaults`, `ViewerFeatures`, `UpdateFeatureDefaults`; privacy features are on by default for user sessions since 0.2.0-beta) and, where it still has one, a switch in Settings (voice calls, ringback, camera pause at the ear, lock-screen calls, call notifications, names and titles and audio-only live have none since 2026-10-17). `FeatureCatalog` (pure Kotlin) holds each feature's id, preference key, default, benchmark extra and texts, and the Settings card is generated from it; `AppFeatures.registerAll` registers every spec, at process start and before each refresh, and one `features:` line logs the snapshot. An untouched switch follows the constant and an explicit choice sticks. One resolve rule (`FeatureCatalog.resolve`) serves every feature; the exceptions are options stated in the spec: a constant (no preference key, no Settings row), dependencies (`dependsOn`: the row greys out while one is off, for example Find PCs under rotating IDs and PC live streams under Find PCs), a benchmark default, aliases of an extra, an extra that decides in any DEBUG launch, and a stored choice that counts only while Manual settings is on (no feature uses it since relayed calls became an Experiments row on 2026-11-06).
 
 How benchmark extras work. A DEBUG benchmark launch (any `test_*` extra) reads only its extras, default off, so a case ID names exactly one behaviour no matter what the phone's Settings say. Release builds ignore the extras unless an entry names a Settings switch. Because of that, every release-ON feature runs OFF in a benchmark case unless its extra is passed; the runner's `test_user_launch` variant runs the shipped defaults (TESTING). Benchmark tunables are listed in square brackets in the register; [testing.md](testing.md) says how a case carries them.
 

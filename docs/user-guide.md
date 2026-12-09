@@ -6,6 +6,8 @@ For people who use MeshLive: how to install, update and verify it, what it can d
 - [Features](#features)
 - [Use the app](#use-the-app)
 - [FAQ](#faq)
+- [Glossary](#glossary)
+- [Contact us](#contact-us)
 
 ## Install, update and verify
 
@@ -38,7 +40,7 @@ When two phones connect, each tells the other which MeshLive release it runs (in
 
 #### No internet at all
 
-A friend who already has MeshLive can send it to you: in MeshLive's **Help**, they tap **Share this app** and send it with Quick Share, Nearby Share or Bluetooth. The share screen shows the APK hash and the signing-certificate hash, so you can compare them with the release page. An experimental "Share app nearby" screen serves the file over a local Wi-Fi Direct link instead.
+A friend who already has MeshLive can send it to you: in MeshLive's **Settings**, under About and updates, they tap **Share this app** and send it with Quick Share, Nearby Share or Bluetooth. The share screen shows the APK hash and the signing-certificate hash, so you can compare them with the release page. An experimental "Share app nearby" screen serves the file over a local Wi-Fi Direct link instead.
 
 #### Other files
 
@@ -120,7 +122,7 @@ Signing certificate SHA-256 (also in each release's notes and `signing-cert.sha2
   and newer some phones turn off full-screen call alerts for apps that are not the phone's dialer; the Calls
   screen then asks once ("Allow full-screen incoming calls") and Settings keeps the link to Android's page.
 - **A call can move to a new Bluetooth link.** On a direct Bluetooth LE (GATT) call, if one direction goes quiet (you can be heard but cannot hear, or the other way round), the app can set up a new link to the same person by itself and keep the same call going, with the same keys. It is not a redial and it never calls anyone else. If the new link cannot be set up within about 12 seconds, the call ends as before. Relayed, Classic and L2CAP calls are not moved.
-- **Wi-Fi (optional, off by default).** The top of Settings has one row, "Use Wi-Fi when it helps", with two options under
+- **Wi-Fi (optional, off by default).** The main Settings page has one row, "Use Wi-Fi when it helps", with two options under
   it. "Use Wi-Fi when it helps" lets calls and live streams move to Wi-Fi after they connect over Bluetooth, when both phones support it;
   Bluetooth stays connected and takes over if Wi-Fi stops. Turned on during a
   call or live stream, it works from the next one. A call that stays on Bluetooth says why in Link health ("Wi-Fi not
@@ -152,7 +154,7 @@ Signing certificate SHA-256 (also in each release's notes and `signing-cert.sha2
   strangers are always on; they have no switch. They protect calls. Live streams are different: while you send, watch
   or pass on a live stream (video or audio-only), anyone nearby with radio equipment can record your phone's long-term
   ID. If you must not be linked to a stream, do not watch it or pass it on. Details: [privacy.md](privacy.md).
-- **One name .** "Your name" (Settings) is the name others see, and "Who sees my name" decides who: people you call or who call
+- **One name.** "Your name" (Settings) is the name others see, and "Who sees my name" decides who: people you call or who call
   you, only your contacts, or nobody. It is sent encrypted inside the call, never broadcast; a stranger you call gets it only after they answer and their phone proves who it is, and never if you blocked them; a stranger you answer gets it the same way, only after their phone proves who it is. Your QR code carries it, so a new
   contact is saved under it (they can rename you). Phones whose name you cannot see show a made-up name such as "Blue Otter".
   "Hide phone name" (Settings > Privacy) is on too, after you say yes on the first start.
@@ -173,10 +175,10 @@ time you use video.
 
 - **Tabs.** The bottom bar has Live (the live streams near you, with Go live pinned at the bottom), Calls (Nearby:
   everyone in range with voice and video buttons; Recent: your call history, tap to call back), Contacts (the people
-  you saved, with Add contact pinned at the bottom) and Settings (a short list: your name, Allow calls, Relay video for
-  others, Video quality, with pages for Video and Privacy, an Advanced label further down with five rows:
+  you saved, with Add contact pinned at the bottom) and Settings (a short list: Your code, your name and who sees it, Allow calls, Relay video for
+  others, Video quality, with pages for Video and Privacy, the Wi-Fi row, an Advanced label further down with five rows:
   Connection, Manual video, Playback, Experiments and Help and feedback, each opening one page, then About and updates
-  (About this app, the update switches, Check now, Share this app) and a red Delete everything at the bottom). The small status at the top right of every tab is a green dot when
+  (About this app, Contact us, the update switches, Check now, Share this app) and a red Delete everything at the bottom). The small status at the top right of every tab is a green dot when
   all is well, or the one thing that needs you (Bluetooth off, permissions, Hidden, battery saver, phone hot); tap it
   for details. Your code and ID are shown only on Add contact (Show my code).
 - **Hide your phone's name.** On the first start, after the permissions, one step asks whether to hide your phone's
@@ -205,16 +207,16 @@ time you use video.
   at the top right still shows "Ready" and Calls says "No one found yet". Only Settings > Advanced > Help and feedback
   says "Turn on Location so Android lets this phone find nearby phones", with a Fix button that opens Android's
   Location settings. If nobody shows up on an Android 10 or 11 phone, check the Location switch first.
-- **Video quality: Auto.** Auto chooses the picture size, frame rate and bitrate from how much the Bluetooth
-  link to the other phone can carry, starting at 360p for a typical link, and moves up or down while you stream
-  or talk; on a very weak link it keeps the audio and drops the video. (Experimental: the measured Auto ladder
-  is off in normal builds until its phone tests pass.) Manual video settings under Advanced stay exactly as you set
+- **Video quality: Auto.** Auto adjusts the bitrate while you stream or talk, and in calls also the picture
+  size, to what the Bluetooth link to the other phone delivers. (Experimental, off in normal builds until its phone
+  tests pass: a measured Auto ladder that also picks the starting picture size, frame rate and bitrate from the
+  measured link, from 360p for a typical link, and keeps the audio and drops the video on a very weak link.) Manual video settings under Advanced stay exactly as you set
   them, and the app warns when a size, frame rate and bitrate you picked are too far apart to look clear.
 - **Call and live controls.** One row of round buttons with the red End in the middle. A call: Mute, Camera, End, Flip,
   Speaker (Flip works once the camera is on). Speaker switches between the earpiece and the loudspeaker; when a headset is plugged in
   it opens a short list of where the sound can play. A video live: Mute, Camera, End, Flip, Pause. Mute stops your sound and the video
   goes on; Camera off stops your picture and the sound goes on. Viewers see "Muted" or "Camera off" when you and they use a version
-  that supports it (Settings > Experiments > Show Muted and Camera off to viewers; off by default). An audio-only live has Mute, End and
+  that supports it (Settings > Video quality > Show Muted and Camera off to viewers; off by default). An audio-only live has Mute, End and
   Pause, and Switch to video ends the radio and starts a video live with the same title.
 - **Broadcast.** Tap Go live, then Go live again on the camera screen. Viewers see it under Live. Pause keeps the authenticated link alive; Resume
   continues media; Stop sends an authenticated End.
@@ -263,7 +265,7 @@ time you use video.
   by default) and Read receipts (off; both of you must turn them on). A banner appears when something stops messages: a person who is not yet a
   contact, a safety number you still need to compare, keys that changed (nothing is sent until you compare again or accept the new keys), or
   an older app on their side. A new message gives one notification per conversation (channel "Messages" in the system settings, where you choose its sound); a locked phone shows only "New message" unless you allowed names on the lock screen, and the text appears only on an unlocked phone. Tap it to open that conversation; "Mark as read" appears when the notification showed the whole message. Android asks once for permission to show notifications. With the switch off, Contacts keeps its single contact sheet.
-- **Blocking calls.** Settings > Block unknown callers (off by default) declines, without ringing, every call from someone who is not a verified contact; it shows in Recent as "Blocked call", and the caller sees an ordinary decline. It does not stop a stranger from tying up your phone: each declined attempt keeps your phone busy for 3 to 7 seconds (so that the caller cannot tell the decline was automatic), and while it is busy nobody else can call you. Someone who keeps calling can keep you hard to reach for your real contacts; the only sign is the "Blocked call" rows in Recent. Settings > Blocked people lists everyone you blocked and unblocks them; block from a Recent row (press and hold), from a contact, or with "Decline and block" on an incoming call. A blocked person's calls are declined, their own live streams and radio are hidden from the list (a copy another phone relays can stay listed, because the list only knows who sends a stream it hears directly; opening it stops it as soon as the app knows who is sending it, and one that is playing stops too), your phone exchanges no messages with theirs, relays nothing for them and sends them none of your streams, and if they were a contact who could recognise your phone nearby, that stops too (your other contacts then recognise your phone again after your next call with each of them). A block follows the person's real ID, which a phone shows before ringing only to its verified contacts and to phones that do not hide their ID; a stranger calls under a one-time ID that changes every call, so for strangers use Block unknown callers. In plain words: blocking a person who is not your verified contact does not stop their phone from ringing yours. "Report" (in the Block dialog and on a nearby person's row) does the same as Block and also keeps the person hidden on your phone; it tells nobody, unless you then tap Tell MeshLive and send the email yourself. If you answer a stranger who turns out to be someone you blocked, the call ends within a few seconds without your camera or microphone having been on, and Recent shows a blocked call; if you call a stranger who turns out to be someone you blocked, the call ends within a few seconds before your phone shows them who you are (your name is not sent to them either). If you call someone whose phone shows it is someone you blocked, their phone rings briefly and the call then ends within a few seconds like any call that is not answered; your name, camera and microphone are not sent to them. If the saved block list can't be read, Settings and Blocked people show "Block list can't be read" with Reset: until you reset it nobody is blocked and calls ring as usual, and Reset unblocks everyone so you can block people again.
+- **Blocking calls.** Settings > Privacy > Block unknown callers (off by default) declines, without ringing, every call from someone who is not a verified contact; it shows in Recent as "Blocked call", and the caller sees an ordinary decline. It does not stop a stranger from tying up your phone: each declined attempt keeps your phone busy for 3 to 7 seconds (so that the caller cannot tell the decline was automatic), and while it is busy nobody else can call you. Someone who keeps calling can keep you hard to reach for your real contacts; the only sign is the "Blocked call" rows in Recent. Settings > Privacy > Blocked people lists everyone you blocked and unblocks them; block from a Recent row (press and hold), from a contact, or with "Decline and block" on an incoming call. A blocked person's calls are declined, their own live streams and radio are hidden from the list (a copy another phone relays can stay listed, because the list only knows who sends a stream it hears directly; opening it stops it as soon as the app knows who is sending it, and one that is playing stops too), your phone exchanges no messages with theirs, relays nothing for them and sends them none of your streams, and if they were a contact who could recognise your phone nearby, that stops too (your other contacts then recognise your phone again after your next call with each of them). A block follows the person's real ID, which a phone shows before ringing only to its verified contacts and to phones that do not hide their ID; a stranger calls under a one-time ID that changes every call, so for strangers use Block unknown callers. In plain words: blocking a person who is not your verified contact does not stop their phone from ringing yours. "Report" (in the Block dialog and on a nearby person's row) does the same as Block and also keeps the person hidden on your phone; it tells nobody, unless you then tap Tell MeshLive and send the email yourself. If you answer a stranger who turns out to be someone you blocked, the call ends within a few seconds without your camera or microphone having been on, and Recent shows a blocked call; if you call a stranger who turns out to be someone you blocked, the call ends within a few seconds before your phone shows them who you are (your name is not sent to them either). If you call someone whose phone shows it is someone you blocked, their phone rings briefly and the call then ends within a few seconds like any call that is not answered; your name, camera and microphone are not sent to them. If the saved block list can't be read, Settings and Blocked people show "Block list can't be read" with Reset: until you reset it nobody is blocked and calls ring as usual, and Reset unblocks everyone so you can block people again.
 - **Transport and pairing.** LE GATT is the pairing-free default. Classic needs the two phones paired once in Android
   Bluetooth settings (a mutual bond: discovery is BLE, whose rotating private addresses only a bond can resolve, and
   Android hides a phone's own Classic address from apps), unless both phones turn on the experimental Classic without
@@ -314,8 +316,9 @@ four relays in the protocol, but the call relay is experimental and off unless y
 Relayed calls (beta).
 
 **Does it work with an iPhone or a Mac?** Yes for the iPhone: MeshLive for iPhone is on the
-[App Store](https://apps.apple.com/app/id6834136798) (iOS 17 or later), and an Android phone and an iPhone call each
-other and watch each other's livestreams with their default settings. Android looks for iPhones by default ("Find
+[App Store](https://apps.apple.com/app/id6834136798) (iOS 17 or later). With their default settings an Android phone and an
+iPhone call each other, and the iPhone watches or listens to Android livestreams. The App Store version cannot go
+live or pass streams on yet: going live and passing streams on return in a later update. Android looks for iPhones by default ("Find
 iPhones" under Settings > Advanced > Connection); an iPhone whose app is in the background cannot be found. The Mac
 app is coming soon to the Mac App Store (until then it is a source build). Downloads for every platform:
 [meshlive.github.io](https://meshlive.github.io).

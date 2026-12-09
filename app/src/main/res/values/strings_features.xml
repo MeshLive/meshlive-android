@@ -28,8 +28,8 @@
     <string name="feat_find_pcs_description">Also look for the short announcement a Windows PC sends, so a PC that runs MeshLive can appear in the call list. Searching uses one more scan filter and also listens for longer adverts, and works only on a phone whose Bluetooth supports them. Needs rotating call IDs to be on. Your own announcement and every security check stay the same.</string>
 
     <!-- Share app nearby (OfflineAppShare.kt, phone test T9) -->
-    <string name="feat_share_app_nearby">Show Share app nearby in Help</string>
-    <string name="feat_share_app_nearby_description">Adds Share app nearby to Help. This phone starts its own Wi-Fi Direct network and a download page, and shows two codes another phone scans to join it and download the app without internet. It stops after 10 minutes, and it cannot start during a stream or call because Wi-Fi Direct slows Bluetooth.</string>
+    <string name="feat_share_app_nearby">Show Share app nearby in About and updates</string>
+    <string name="feat_share_app_nearby_description">Adds Share app nearby to About and updates in Settings. This phone starts its own Wi-Fi Direct network and a download page, and shows two codes another phone scans to join it and download the app without internet. It stops after 10 minutes, and it cannot start during a stream or call because Wi-Fi Direct slows Bluetooth.</string>
 
     <!-- Native libopus call audio (NativeOpusCodec.kt, phone test T10) -->
     <string name="feat_native_opus">Call audio with loss recovery</string>

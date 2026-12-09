@@ -6809,7 +6809,7 @@ class MainActivity : AppCompatActivity() {
                 onConnectivityFeatureChanged(spec, enabled)
         }
         val privacy = listOf(ConnectivityFeatures.bmh3, ConnectivityFeatures.bmh3Pseudonyms)
-        // The Google Play flavour offers no "Share app nearby", so it has no settings row there either.
+        // A build without Share app nearby (APP_SHARE_AVAILABLE false) has no settings row for it either.
         // Settings > Experiments since 2026-11-04: Share app nearby (where available), Find PCs and PC live streams.
         // The Wi-Fi carrier switches have their own rows (Settings > Advanced > Connection Wi-Fi), not this block.
         val pcs = listOf(ConnectivityFeatures.findPcs, ConnectivityFeatures.pcStreams)

@@ -10,7 +10,7 @@ Which document answers what is listed under [Documentation in the README](README
 
 Use the forms behind **New issue** ([templates](.github/ISSUE_TEMPLATE/)):
 
-- **Bug report**: something failed (connection, video, audio, crash, pairing). Paste the in-app diagnostics block (About, then Export diagnostics). It holds no media, messages, contact names or full identity keys.
+- **Bug report**: something failed (connection, video, audio, crash, pairing). Paste the in-app diagnostics block (Settings > Help and feedback > Export diagnostics). It holds no media, messages, contact names or full identity keys.
 - **Device compatibility report**: what worked on which phone pair, including when everything worked.
 - **Feature request**: describe your situation (who, where, how many phones, what connectivity), not only the feature.
 

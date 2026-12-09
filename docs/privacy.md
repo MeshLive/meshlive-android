@@ -20,7 +20,7 @@ For users: what other people can learn about you when you use MeshLive, what is 
   exposure. If you must not be linked to a stream, do not watch it or pass it on.
 - Your name, if you set one, is never broadcast. A stranger you call gets it only after they answer and their phone
   proves who it is, and never if you blocked them. A stranger you answer learns it the same way: only after their phone
-  proves who it is, and never if you blocked them. "Only people I verified" and "Nobody" are unchanged. A stream title is public, so everyone nearby can read it.
+  proves who it is, and never if you blocked them. "Only my contacts" and "Nobody" are unchanged. A stream title is public, so everyone nearby can read it.
 
 Limits, plainly: a live stream shows the long-term ID of everyone taking part (the person streaming, every viewer and
 every phone passing it on) to anyone listening nearby; on Android 13 and older a phone that connects
@@ -33,8 +33,8 @@ Anyone with a Bluetooth scanner in range can read what MeshLive broadcasts. They
 **content** of calls, streams and messages is encrypted. What the announcements reveal depends on the settings and the
 app versions below.
 
-**What a phone broadcasts.** When a phone offers a call or a stream it sends a 22-byte Bluetooth LE announcement (or an
-equivalent service UUID when the experimental "find iPhones" switch is on) containing:
+**What a phone broadcasts.** When a phone offers a call or a stream it sends a 22-byte Bluetooth LE announcement (an
+iPhone sends an equivalent service UUID instead, which Android reads while the "Find iPhones" switch is on, the default) containing:
 
 - a **six-byte ID**. With rotating discovery IDs on (the default) it is a random-looking 48-bit ID
   that changes every 15 minutes. It is derived from a key that never leaves the phone, so it says nothing about who
@@ -157,7 +157,7 @@ the middle, so a relayed call from a stranger is marked "via a phone nearby".
 - **Other Bluetooth radios.** Android's own beacons (Find My Device, offline finding, Fast Pair), the phone's
   connection-request addresses, and the size and timing of encrypted data on a link are outside the app's control; they
   show that a call or stream is happening, and roughly of what kind.
-- A stream title is public: anyone nearby can read it. Your optional name is sent only inside the encrypted session, to the people Settings > Your ID > Who sees my name allows.
+- A stream title is public: anyone nearby can read it. Your optional name is sent only inside the encrypted session, to the people Settings > Who sees my name allows.
 
 To reduce exposure further: switch Bluetooth off when you do not need it, switch **Allow calls** off when you are
 not expecting calls, leave your name and stream titles empty, keep "Hide phone name" on, and
@@ -309,8 +309,8 @@ problem privately, read [SECURITY.md](../SECURITY.md).
   the hardware-backed Keystore and cannot be restored on another phone, so a backup would be useless, and nothing
   about your calls, contacts or messages (for example call history by peer prefix) is sent to Google's backup.
 - **Names on the lock screen.** Call and stream notifications show the other person's name only while the phone is
-  unlocked; a locked screen shows just the app name and "Active" or "Incoming call". Settings > Features "Show caller
-  names on the lock screen" is an opt-in that also shows the caller's name there.
+  unlocked; a locked screen shows just the app name and "Active" or "Incoming call". Settings > Privacy "Show names
+  on lock screen" is an opt-in that also shows the caller's name there.
 
 **What is not hidden.**
 

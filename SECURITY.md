@@ -14,8 +14,6 @@ MeshLive is pre-release software. Security fixes go to:
 | `main` (development) | Yes |
 | Older releases | No. Please update to the latest release |
 
-Until the first release, only `main` exists.
-
 ## Reporting a vulnerability
 
 **Please do not open a public issue, pull request or discussion for a security problem.**
@@ -36,8 +34,8 @@ that issue.
 - What an attacker needs (physical range, a paired phone, a malicious relay, a rooted device, and so on) and what
   they gain (read content, impersonate someone, make a call or relay misbehave, recover wiped data, trick a user into
   installing a different app).
-- Steps to reproduce, or a short proof of concept. Logs help; the in-app diagnostics block (About, then Export
-  diagnostics) contains no media, messages, contact names or full identity keys.
+- Steps to reproduce, or a short proof of concept. Logs help; the in-app diagnostics block (Settings > Help and
+  feedback > Export diagnostics) contains no media, messages, contact names or full identity keys.
 - The phones and Android versions you tested on.
 - Whether you plan to publish your findings, and any date you would like us to work towards.
 
@@ -61,7 +59,7 @@ If we decide something is not a vulnerability, we will explain why.
 
 In scope:
 
-- **Protocol, identity and encryption**: the BMH2 handshakes, BMS1 hop records, BME1 endpoint content, key
+- **Protocol, identity and encryption**: the BMH2 and BMH3 handshakes, BMS1 hop records, BME1 endpoint content, key
   agreement, signatures, replay and ordering protection, and identity verification
   ([protocol reference](docs/dev/protocol/README.md)).
 - **Relay chains and admission**: a relay or child that bypasses admission, reads content it should not, injects or
