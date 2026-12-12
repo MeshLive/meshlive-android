@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_bg_title">Tetap membantu di latar belakang</string>
+    <string name="onboarding_bg_intro">Ponsel dalam jaringan mesh hanya dapat membantu selama aplikasi tetap berjalan. Agar panggilan atau siaran langsung dapat diteruskan saat layar mati, Android harus mengizinkan aplikasi ini tetap bekerja di latar belakang.</string>
+    <string name="onboarding_bg_cost_title">Dampak penggunaan</string>
+    <string name="onboarding_bg_cost_text">Aplikasi menggunakan lebih banyak baterai saat panggilan, siaran langsung, atau penerusan sedang aktif. Jika semuanya tidak aktif, aplikasi tidak melakukan apa pun di latar belakang.</string>
+    <string name="onboarding_bg_warning_title">Baterai dan suhu</string>
+    <string name="onboarding_bg_warning_text">Meneruskan panggilan dan siaran langsung menggunakan baterai tambahan dan dapat membuat ponsel hangat. Anda dapat mengubah akses latar belakang di setelan baterai Android.</string>
+    <string name="onboarding_bg_allow">Izinkan berjalan di latar belakang</string>
+    <string name="onboarding_bg_skip">Nanti saja</string>
+    <string name="onboarding_bg_done">Lanjutkan</string>
+    <string name="onboarding_bg_allowed">Diizinkan. Ponsel ini dapat terus membantu di latar belakang.</string>
+    <string name="onboarding_bg_declined">Tidak diizinkan. Anda dapat mengizinkannya nanti melalui Setelan.</string>
+    <string name="battery_exemption_dialog_title">Izinkan berjalan di latar belakang?</string>
+    <string name="battery_exemption_dialog_text">Agar panggilan dan video tetap dapat diteruskan saat layar mati, Android harus mengizinkan aplikasi ini berjalan di latar belakang. Aplikasi menggunakan lebih banyak baterai saat panggilan, video langsung, atau penerusan aktif. Anda dapat membatalkannya melalui setelan baterai Android.</string>
+    <string name="battery_exemption_dialog_allow">Lanjutkan</string>
+    <string name="battery_exemption_dialog_skip">Nanti saja</string>
+</resources>
