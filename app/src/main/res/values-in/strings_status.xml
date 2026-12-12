@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Status dan dialog singkat. -->
+<resources>
+    <string name="status_line_bluetooth_off">Bluetooth nonaktif.</string>
+    <string name="status_search_wait">Android membatasi frekuensi pencarian aplikasi. Mencari lagi dalam %1$d dtk.</string>
+    <string name="status_turn_on_bluetooth">Aktifkan Bluetooth untuk melanjutkan.</string>
+    <string name="status_no_bluetooth">Ponsel ini tidak mendukung Bluetooth.</string>
+    <string name="status_bluetooth_off_retry">Aktifkan Bluetooth, lalu coba lagi.</string>
+    <string name="status_ready_live">Siap. Mulai siaran langsung atau temukan siaran langsung.</string>
+    <string name="status_too_hot">Ponsel Anda terlalu panas. Biarkan dingin sebelum memulai video.</string>
+    <string name="live_status_bluetooth_off">Bluetooth nonaktif. Siaran Anda akan kembali saat Bluetooth aktif.</string>
+    <string name="live_status_bluetooth_back">Bluetooth aktif kembali. Siaran Anda terlihat lagi.</string>
+    <string name="live_status_paused_viewers">Dijeda. Penonton tetap terhubung.</string>
+    <string name="live_status_paused_audio">Dijeda. Mikrofon mati. Pendengar tetap terhubung.</string>
+    <string name="live_status_resuming">Melanjutkan…</string>
+    <string name="live_status_resumed">Siaran langsung aktif kembali.</string>
+    <string name="live_status_waiting">Anda sedang siaran langsung. Menunggu penonton.</string>
+    <string name="live_status_no_viewer">Belum ada penonton yang siap.</string>
+    <string name="live_status_failed">Tidak dapat memulai siaran. Coba lagi.</string>
+    <string name="live_camera_size">Kamera %1$s tidak dapat menyesuaikan ukuran siaran ini. Balik kamera sebelum memulai siaran langsung.</string>
+    <string name="camera_failed">Kamera tidak dapat dimulai. Tutup aplikasi kamera lain, lalu coba lagi.</string>
+    <string name="relay_failed">Tidak dapat mulai meneruskan video. Coba lagi.</string>
+    <string name="watch_rejoining">Menemukan jalur lain ke siaran. Menghubungkan kembali…</string>
+    <string name="watch_connection_lost">Koneksi terputus. Mencari siaran lagi…</string>
+    <string name="watch_stream_lost">Siaran terputus. Menampilkan siaran di sekitar.</string>
+    <string name="watch_cannot_play">Ponsel ini tidak dapat memutar siaran tersebut.</string>
+    <string name="watch_stream_full">Siaran ini sedang penuh. Siaran akan ditampilkan sebagai tersedia saat ada ruang.</string>
+    <string name="watch_joining">Bergabung dengan %1$s…</string>
+    <string name="watch_reconnecting">Menghubungkan kembali ke siaran yang sama…</string>
+    <string name="watch_failed">Tidak dapat mulai menonton. Coba lagi.</string>
+    <string name="call_no_video_support">Video tidak didukung di ponsel ini.</string>
+    <string name="call_waiting_for_messages">Menyelesaikan pertukaran pesan terlebih dahulu. Ketuk orang tersebut lagi sebentar lagi.</string>
+    <string name="call_incoming_busy">Ada panggilan masuk. Coba lagi sebentar lagi.</string>
+    <string name="call_choose_title">Telepon %1$s</string>
+    <string name="call_couldnt_start">Tidak dapat memulai panggilan. Coba lagi.</string>
+    <string name="wifi_advice_title">Matikan Wi-Fi agar video lebih lancar</string>
+    <string name="wifi_advice">Koneksi Wi-Fi 2,4 GHz dapat memperlambat Bluetooth. Coba jaringan 5 GHz atau matikan Wi-Fi untuk meningkatkan kualitas video.</string>
+    <string name="wifi_advice_continue">Tetap lanjutkan</string>
+    <string name="appear_as">Anda terlihat sebagai %1$s</string>
+    <string name="appear_as_rotating">Anda terlihat sebagai %1$s · berubah setiap 15 mnt</string>
+    <string name="appear_as_info_title">Nama Anda di sekitar</string>
+    <string name="appear_as_info">Untuk menjaga privasi, ponsel Anda menampilkan ID acak yang berubah setiap 15 menit kepada orang di sekitar, lalu membuat nama samaran dari ID tersebut. Nama asli Anda, jika diatur, hanya dikirim secara terenkripsi kepada orang yang Anda pilih (Setelan › Nama Anda).</string>
+    <string name="settings_name_not_set_rotating">Belum diatur</string>
+    <string name="attach_cannot_open_type">Jenis file ini tidak dapat dibuka di sini.</string>
+    <string name="attach_no_app">Tidak ada aplikasi di ponsel ini yang dapat membuka file tersebut.</string>
+</resources>
