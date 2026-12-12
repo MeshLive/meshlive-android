@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Persetujuan saat pemindaian dan hasil verifikasi. -->
+<resources>
+    <string name="ql_consent_checkbox">Izinkan ponsel %1$s mengenali ponsel Anda di sekitar</string>
+    <string name="ql_consent_line">Setelah itu, kalian dapat saling menelepon dari Kontak. Nonaktifkan agar tetap tidak dikenali; Anda masih dapat menelepon dari menu Di sekitar.</string>
+    <string name="ql_result_recognised">%1$s ditambahkan. Anda dapat meneleponnya dari Kontak saat berada di sekitar.</string>
+    <string name="ql_result_declined">%1$s ditambahkan. Pengenalan di sekitar nonaktif. Untuk menelepon, temukan satu sama lain di Di sekitar.</string>
+    <string name="ql_result_not_finished">%1$s ditambahkan, tetapi kedua ponsel belum selesai saling mengenali. Pindai kode masing-masing lagi, atau lakukan satu panggilan dari Di sekitar.</string>
+    <string name="ql_result_one_scan">Tunjukkan kode Anda agar kalian dapat saling menelepon dari Kontak.</string>
+    <string name="ql_call_now">Telepon sekarang</string>
+    <string name="ql_visibility_off_warning">Kontak perlu menelepon Anda atau memindai kode Anda lagi untuk menemukan Anda di sekitar.</string>
+</resources>
