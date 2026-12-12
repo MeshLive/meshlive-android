@@ -9,7 +9,7 @@
     <string name="mv2_ui_preview_photo">Foto</string>
     <string name="mv2_ui_preview_video">Video</string>
     <string name="mv2_ui_preview_voice">Catatan suara</string>
-    <string name="mv2_ui_preview_file">File</string>
+    <string name="mv2_ui_preview_file">Berkas</string>
     <string name="mv2_ui_preview_message">Pesan</string>
     <string name="mv2_ui_preview_you">Anda: %1$s</string>
     <string name="mv2_ui_row_keys_changed">Kunci berubah. Bandingkan lagi.</string>
