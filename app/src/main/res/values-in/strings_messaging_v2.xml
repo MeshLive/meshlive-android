@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messaging v2 fase 1b (eksperimental): catatan lampiran dan peringatan kartu file. -->
+<resources>
+    <string name="mv2_attach_photo_video">Foto atau video</string>
+    <string name="mv2_attach_file">File</string>
+    <string name="mv2_attach_original">Asli</string>
+    <string name="mv2_attach_original_hint">Mempertahankan gambar penuh. Foto JPEG kehilangan informasi lokasi dan kamera; jenis gambar lainnya dikirim apa adanya dan mungkin membawa data tersembunyi.</string>
+    <string name="mv2_note_photo_reencoded">Ukuran diperkecil; informasi lokasi dan kamera dihapus.</string>
+    <string name="mv2_note_jpeg_metadata_removed">Dikirim sebagai gambar asli; informasi lokasi dan kamera dihapus.</string>
+    <string name="mv2_note_original_hidden_data">Dikirim tanpa perubahan. Detail foto, termasuk lokasi, mungkin disertakan.</string>
+    <string name="mv2_note_animation_kept">Dikirim tanpa perubahan untuk mempertahankan animasi. File mungkin membawa data tersembunyi.</string>
+    <string name="mv2_note_jpeg_unreadable">Gambar tidak dapat disalin persis, jadi ukurannya diperkecil.</string>
+    <string name="mv2_note_video_remuxed">Dikirim tanpa informasi lokasi. Video itu sendiri tidak diubah.</string>
+    <string name="mv2_note_video_as_file">Dikirim tanpa perubahan. Informasi lokasi mungkin disertakan.</string>
+    <string name="mv2_note_sent_as_is">Dikirim apa adanya.</string>
+    <string name="mv2_file_open">Buka</string>
+    <string name="mv2_file_save">Simpan</string>
+    <string name="mv2_file_show_picture">Tampilkan gambar</string>
+    <string name="mv2_file_warning_general">Jenis file ini tidak dapat dibuka dari Pesan. Simpan hanya jika Anda memang mengharapkannya.</string>
+    <string name="mv2_file_warning_dangerous">File ini dapat memasang atau menjalankan kode. Pesan tidak pernah membukanya. Simpan hanya jika Anda mengenal dan memercayai pengirimnya.</string>
+    <string name="mv2_file_save_anyway">Tetap simpan</string>
+    <string name="mv2_file_not_openable">Jenis file ini tidak dapat dibuka dari Pesan</string>
+    <string name="mv2_file_no_app">Tidak ada aplikasi yang dapat menampilkannya</string>
+    <string name="mv2_file_picture_failed">Gambar tidak dapat ditampilkan</string>
+    <string name="mv2_file_too_large">Ukuran file melebihi %1$d MB</string>
+</resources>
