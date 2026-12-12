@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Navigasi, halaman setelan, dan label antarmuka. -->
 <resources>
-    <string name="badge_live">LIVE</string>
+    <string name="badge_live">LANGSUNG</string>
     <string name="action_go_live">Mulai siaran langsung</string>
     <string name="info_more">Informasi selengkapnya</string>
     <string name="info_close">Mengerti</string>
-    <string name="nav_live">Live</string>
+    <string name="nav_live">Langsung</string>
     <string name="nav_calls">Panggilan</string>
     <string name="nav_contacts">Kontak</string>
     <string name="live_nearby_title">Live di sekitar</string>
