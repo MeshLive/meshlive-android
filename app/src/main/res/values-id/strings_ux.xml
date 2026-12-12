@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Terjemahan Bahasa Indonesia untuk teks panggilan, siaran langsung, dan riwayat. -->
+<resources>
+    <string name="call_end_ended">Panggilan berakhir</string>
+    <string name="call_end_dropped">Panggilan terputus: koneksi hilang</string>
+    <string name="call_end_other_phone">Panggilan diakhiri oleh ponsel lain</string>
+    <string name="call_end_incoming_failed">Panggilan masuk tidak dapat tersambung</string>
+    <string name="call_end_messages_failed">Pesan tidak dapat dikirim. Coba lagi.</string>
+    <string name="call_end_connect_failed">Panggilan tidak dapat tersambung. Coba lagi.</string>
+    <string name="call_end_declined">Panggilan ditolak</string>
+    <string name="call_end_cancelled">Panggilan dibatalkan</string>
+    <string name="call_end_no_answer">Tidak dijawab</string>
+    <string name="call_end_missed">Panggilan tak terjawab</string>
+    <string name="call_end_caller_cancelled">Penelepon mengakhiri panggilan</string>
+    <string name="call_end_busy">Sibuk: mereka sedang melakukan panggilan lain. Coba lagi sebentar lagi.</string>
+    <string name="call_end_reachable">%1$s. Anda sudah dapat menerima panggilan lagi.</string>
+    <string name="call_end_available">%1$s. Anda sudah dapat melakukan panggilan lagi.</string>
+    <string name="call_status_ringing">Berdering…</string>
+    <string name="call_status_starting_video">Memulai video dan suara…</string>
+    <string name="call_status_starting_voice">Memulai panggilan suara…</string>
+    <plurals name="live_end_confirm_title">
+        <item quantity="one">Akhiri siaran langsung untuk %d penonton?</item>
+        <item quantity="other">Akhiri siaran langsung untuk %d penonton?</item>
+    </plurals>
+    <string name="live_end_confirm_action">Akhiri siaran langsung</string>
+    <string name="go_live_with_title">Mulai siaran langsung</string>
+    <string name="go_live_without_title">Mulai siaran langsung tanpa judul</string>
+    <string name="video_live_disclosure_message">Siaran langsung Anda bersifat publik. Siapa pun di sekitar yang menggunakan MeshLive dapat menonton, dan siaran ini dapat diteruskan kepada orang yang lebih jauh.</string>
+    <string name="video_live_disclosure_confirm">Mulai siaran langsung</string>
+    <string name="missed_call_title">Panggilan tak terjawab</string>
+    <string name="missed_call_from">Panggilan tak terjawab dari %1$s</string>
+    <plurals name="missed_calls_from">
+        <item quantity="one">%2$d panggilan tak terjawab dari %1$s</item>
+        <item quantity="other">%2$d panggilan tak terjawab dari %1$s</item>
+    </plurals>
+    <plurals name="missed_calls">
+        <item quantity="one">%1$d panggilan tak terjawab</item>
+        <item quantity="other">%1$d panggilan tak terjawab</item>
+    </plurals>
+    <string name="missed_call_back">Telepon kembali</string>
+    <string name="missed_call_channel">Panggilan tak terjawab</string>
+    <string name="declined_offer_block_unknown">Ditolak. Blokir semua penelepon yang tidak dikenal?</string>
+    <string name="recent_row_description">%1$s, %2$s. Ketuk untuk menelepon lagi. Sentuh dan tahan untuk memblokir.</string>
+    <string name="recent_stranger_row_description">%1$s, %2$s. Tidak tersimpan, jadi tidak dapat ditelepon kembali.</string>
+</resources>
