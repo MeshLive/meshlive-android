@@ -253,7 +253,7 @@
     <string name="call_video_on">Video aktif</string>
     <string name="call_add_video">Tambahkan video</string>
     <string name="call_flip">Balik</string>
-    <string name="call_speaker">Speaker</string>
+    <string name="call_speaker">Pengeras suara</string>
     <string name="call_end">Akhiri</string>
     <string name="call_end_description">Akhiri panggilan</string>
     <string name="call_incoming_video">Panggilan video masuk</string>
