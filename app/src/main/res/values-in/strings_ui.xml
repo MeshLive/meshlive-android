@@ -35,7 +35,7 @@
     <string name="status_hidden">Tersembunyi</string>
     <string name="status_battery_saver">Penerusan dijeda</string>
     <string name="status_hot">Ponsel panas</string>
-    <string name="status_sheet_title">Status</string>
+    <string name="status_sheet_title">Status perangkat</string>
     <string name="status_row_bluetooth">Bluetooth</string>
     <string name="status_row_calls">Izinkan panggilan</string>
     <string name="status_row_relay">Teruskan video untuk orang lain</string>
