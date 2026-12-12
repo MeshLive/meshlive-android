@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Terjemahan Bahasa Indonesia untuk status penonton dan fitur media langsung. -->
+<resources>
+    <string name="feat_viewer_frame_age">Beri peringatan saat video macet</string>
+    <string name="feat_viewer_frame_age_description">Saat menonton siaran, gambar yang membeku akan diredupkan dan ditandai ketika tidak lagi diperbarui atau koneksi ke pengirim terputus, agar tidak tampak seolah-olah siaran masih berlangsung. Label kecil menunjukkan sudah berapa lama gambar terakhir diperbarui. Waktu ini dihitung di ponsel sejak gambar terakhir diterima; ini bukan jeda dari kamera.</string>
+    <string name="viewer_signal_lost">Sinyal terputus — menyambungkan kembali</string>
+    <string name="viewer_picture_stalled">Gambar macet — menunggu</string>
+    <string name="viewer_last_picture">Gambar terakhir %1$s yang lalu</string>
+    <string name="viewer_last_update">Pembaruan terakhir %1$s yang lalu</string>
+    <string name="watch_status_signal_lost">Sinyal terputus</string>
+    <string name="watch_status_stalled">Gambar macet</string>
+    <string name="watch_state_muted">Mikrofon dibisukan</string>
+    <string name="watch_state_camera_off">Kamera mati</string>
+    <string name="watch_state_muted_camera_off">Kamera mati, mikrofon dibisukan</string>
+    <string name="feat_live_media_state">Tampilkan status Mikrofon dibisukan dan Kamera mati kepada penonton</string>
+    <string name="feat_live_media_state_description">Saat Anda melakukan siaran langsung, beri tahu penonton ketika mikrofon dibisukan atau kamera dimatikan. Status yang sama juga akan ditampilkan ketika penyiar melakukannya. Semua ponsel dan relay dalam rantai koneksi harus menggunakan versi ini, jadi biarkan fitur ini nonaktif sampai semuanya sudah diperbarui. Jika nonaktif: penonton hanya mendengar keheningan atau melihat gambar diam.</string>
+    <string name="feat_call_bluetooth_output">Headset Bluetooth untuk audio panggilan</string>
+    <string name="feat_call_bluetooth_output_description">Tampilkan headset atau speaker Bluetooth yang terhubung dalam daftar keluaran audio panggilan (Android 12 dan yang lebih baru). Audio Bluetooth menggunakan radio yang sama dengan panggilan, sehingga koneksi panggilan bisa menjadi kurang stabil. Jika nonaktif: audio panggilan hanya menggunakan speaker ponsel, earpiece, atau headset berkabel.</string>
+</resources>
