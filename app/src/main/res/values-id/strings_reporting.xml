@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="report_action">Laporkan</string>
+    <string name="hide_livestream">Sembunyikan siaran langsung ini</string>
+    <string name="report_done">Diblokir dan disembunyikan di ponsel ini.</string>
+    <string name="report_tell_meshlive">Beri tahu MeshLive</string>
+    <string name="contact_us">Hubungi kami</string>
+    <string name="contact_us_subtitle">Pertanyaan, masalah, atau kekhawatiran terkait keamanan</string>
+    <string name="contact_email" translatable="false">meshlive.dev@gmail.com</string>
+</resources>
