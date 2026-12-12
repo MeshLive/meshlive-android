@@ -2,7 +2,7 @@
 <!-- Messaging v2 fase 1b (eksperimental): catatan lampiran dan peringatan kartu file. -->
 <resources>
     <string name="mv2_attach_photo_video">Foto atau video</string>
-    <string name="mv2_attach_file">File</string>
+    <string name="mv2_attach_file">Berkas</string>
     <string name="mv2_attach_original">Asli</string>
     <string name="mv2_attach_original_hint">Mempertahankan gambar penuh. Foto JPEG kehilangan informasi lokasi dan kamera; jenis gambar lainnya dikirim apa adanya dan mungkin membawa data tersembunyi.</string>
     <string name="mv2_note_photo_reencoded">Ukuran diperkecil; informasi lokasi dan kamera dihapus.</string>
