@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Setelan > Fitur untuk panggilan dan pemberitahuan layar panggilan. -->
+<resources>
+    <string name="settings_section_features">Fitur</string>
+    <string name="feature_benchmark_note">Ini adalah peluncuran benchmark. Tombol ini menampilkan opsi peluncuran dan tidak dapat diubah.</string>
+    <string name="feature_voice_calls">Panggilan suara</string>
+    <string name="feature_voice_calls_description">Telepon seseorang tanpa video, lalu aktifkan video selama panggilan. Suara panggilan diputar melalui earpiece. Orang yang menggunakan versi aplikasi lebih lama akan menjawab dengan kamera aktif.</string>
+    <string name="feature_ringback">Putar nada panggil</string>
+    <string name="feature_ringback_description">Dengarkan nada panggil saat ponsel orang lain berdering.</string>
+    <string name="feature_ear_camera_pause">Jeda kamera saat di telinga</string>
+    <string name="feature_ear_camera_pause_description">Dalam panggilan video dengan suara melalui earpiece, hentikan pengiriman video dari kamera saat ponsel ditempelkan ke telinga.</string>
+    <string name="feature_lock_screen_calls">Tampilkan panggilan di layar kunci</string>
+    <string name="feature_lock_screen_calls_description">Panggilan masuk akan menyalakan layar dan muncul di atas layar kunci. Nama penelepon tetap disembunyikan sampai Anda membuka kunci, kecuali jika Anda mengizinkannya di bawah.</string>
+    <string name="feature_full_screen_needed">Android memerlukan izin Anda untuk menampilkan peringatan panggilan di atas layar kunci.</string>
+    <string name="feature_full_screen_open">Buka setelan Android</string>
+    <string name="fsi_banner_text">Izinkan panggilan masuk layar penuh: Android hanya menampilkan panggilan dari MeshLive sebagai notifikasi saat ponsel terkunci atau Anda sedang menggunakan aplikasi lain.</string>
+    <string name="fsi_banner_allow">Izinkan</string>
+    <string name="call_busy_declined_while_dialling">%1$s menelepon saat Anda sedang menelepon %2$s. Mereka diberi tahu bahwa Anda sedang sibuk; panggilan Anda tetap berlangsung.</string>
+    <string name="call_busy_declined">%1$s menelepon saat Anda sedang melakukan panggilan. Mereka diberi tahu bahwa Anda sedang sibuk.</string>
+    <string name="feature_call_notifications">Tombol panggilan di notifikasi</string>
+    <string name="feature_call_notifications_description">Panggilan masuk dan yang sedang berlangsung menampilkan tombol Jawab, Tolak, dan Akhiri di notifikasi.</string>
+    <string name="feature_lock_screen_names">Tampilkan nama di layar kunci</string>
+    <string name="feature_lock_screen_names_description">Nonaktif: ponsel yang terkunci hanya menampilkan “Panggilan masuk”. Siapa pun yang dapat melihat layar Anda bisa membaca nama yang ditampilkan di sini.</string>
+    <string name="feature_messages">Obrolan (beta)</string>
+    <string name="feature_messages_description">Kirim pesan, catatan suara, dan foto ke kontak. Pesan akan terkirim saat ponsel Anda dan kontak berada berdekatan.</string>
+    <string name="feature_auto_sync">Kirim obrolan secara otomatis</string>
+    <string name="feature_auto_sync_description">Saat kontak berada dalam jangkauan, kirim dan terima pesan tertunda tanpa perlu mengetuk apa pun. Memerlukan fitur Obrolan.</string>
+    <string name="feature_names">Nama dan judul siaran</string>
+    <string name="feature_names_description">Tambahkan nama opsional ke ID Anda dan judul ke siaran langsung. Judul siaran dapat dilihat siapa pun di sekitar sebelum mereka bergabung.</string>
+    <string name="call_peer_no_voice">Aplikasi %1$s tidak mendukung panggilan suara, jadi kameranya diaktifkan. Anda juga dapat mengaktifkan video.</string>
+    <string name="call_name_hidden_locked">Panggilan terenkripsi</string>
+    <string name="call_name_hidden_locked_hint">Buka kunci untuk melihat siapa yang menelepon.</string>
+    <string name="call_incoming_lookalike">Nama ini mirip dengan %1$s, tetapi ponsel ini belum diverifikasi sebagai kontak tersebut. Pastikan secara langsung sebelum membagikan informasi pribadi.</string>
+    <string name="call_talk_action">Bicara</string>
+    <string name="call_muted_again">Dibisukan</string>
+    <string name="call_unmute_description">Aktifkan mikrofon. Sentuh dan tahan untuk berbicara selama tombol ditekan. Dengan pembaca layar, gunakan tindakan Bicara untuk mulai dan berhenti berbicara.</string>
+    <string name="call_mute_description">Bisukan mikrofon Anda</string>
+</resources>
