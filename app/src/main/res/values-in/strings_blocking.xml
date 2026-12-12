@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pemblokiran panggilan. -->
+<resources>
+    <string name="block_unknown_callers">Blokir penelepon tidak dikenal</string>
+    <string name="block_unknown_callers_description">Panggilan yang tidak dikenali sebagai kontak terverifikasi akan diblokir tanpa berdering dan muncul di Terbaru. Beberapa kontak tersimpan juga mungkin diblokir jika tidak dapat dikenali; Anda dapat menelepon mereka kembali. Jika kontak tersimpan tidak dapat dibaca, panggilan mungkin tetap berdering.</string>
+    <string name="blocked_people_action">Orang yang diblokir</string>
+    <string name="blocked_people_title">Orang yang diblokir</string>
+    <string name="blocked_people_intro">Panggilan yang diblokir tidak akan berdering, dan siaran langsung mereka disembunyikan di ponsel ini. Mereka tidak akan diberi tahu saat Anda memblokirnya.</string>
+    <string name="blocked_people_empty_title">Belum ada yang diblokir</string>
+    <string name="blocked_people_empty_text">Blokir seseorang dari Terbaru (tekan dan tahan baris), dari kontak, atau dengan memilih Tolak dan blokir pada panggilan masuk.</string>
+    <string name="blocked_people_row_since">Diblokir %1$s</string>
+    <string name="blocked_people_row_description">%1$s, diblokir</string>
+    <string name="blocked_people_unblock">Buka blokir</string>
+    <string name="blocked_people_unblock_title">Buka blokir %1$s?</string>
+    <string name="blocked_people_unblock_message">Panggilan mereka akan berdering lagi dan siaran langsung mereka akan muncul di Live.</string>
+    <string name="blocked_people_unblocked">%1$s tidak diblokir lagi</string>
+    <string name="blocked_people_unreadable">Daftar blokir tidak dapat dibaca. Panggilan tidak diblokir sampai Anda mengatur ulang daftar.</string>
+    <string name="block_list_unreadable_title">Daftar blokir tidak dapat dibaca</string>
+    <string name="block_failed_unreadable">Pemblokiran ini tidak disimpan karena daftar blokir tidak dapat dibaca, sehingga panggilan tidak diblokir. Mengatur ulang daftar akan membuka blokir semua orang; setelah itu Anda dapat memblokir orang lagi.</string>
+    <string name="block_list_reset_done">Daftar blokir diatur ulang</string>
+    <string name="block_list_reset_failed">Tidak dapat mengatur ulang daftar blokir. Coba lagi.</string>
+    <string name="blocked_people_reset_title">Atur ulang daftar blokir?</string>
+    <string name="blocked_people_reset_message">Semua orang akan dibuka blokirnya dan Anda dapat memblokir orang lagi.</string>
+    <string name="blocked_people_reset_action">Atur ulang</string>
+    <string name="block_action">Blokir</string>
+    <string name="block_title">Blokir %1$s?</string>
+    <string name="block_message">Siaran langsung mereka akan disembunyikan. Panggilan akan diblokir saat MeshLive dapat mengenali ponsel mereka. Panggilan yang menggunakan ID sementara mungkin tetap berdering; aktifkan Blokir penelepon tidak dikenal untuk menghentikannya juga. Mereka tidak akan diberi tahu.</string>
+    <string name="block_done">%1$s diblokir</string>
+    <string name="block_already">%1$s sudah diblokir</string>
+    <string name="block_full">Daftar blokir penuh. Buka blokir seseorang terlebih dahulu.</string>
+    <string name="block_failed">Tidak dapat menyimpan pemblokiran. Daftar blokir saat ini tidak dapat dibaca.</string>
+    <string name="block_decline_and_block">Tolak dan blokir</string>
+    <string name="block_declined_and_blocked">%1$s ditolak dan diblokir</string>
+    <string name="block_not_possible_title">Ditolak, tetapi tidak diblokir</string>
+    <string name="block_not_possible_message">ID sementara penelepon ini tidak dapat diblokir untuk panggilan berikutnya. Aktifkan Blokir penelepon tidak dikenal untuk menghentikan panggilan dari orang di luar kontak terverifikasi Anda.</string>
+    <string name="block_turn_on_unknown">Blokir semua penelepon tidak dikenal</string>
+    <string name="block_unknown_turned_on">Blokir penelepon tidak dikenal aktif</string>
+    <string name="recent_blocked_call">Panggilan diblokir</string>
+    <string name="recent_blocked_call_detail">Ditolak, %1$s</string>
+</resources>

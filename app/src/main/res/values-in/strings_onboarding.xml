@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Panduan penggunaan pertama. -->
+<resources>
+    <string name="ob_next">Berikutnya</string>
+    <string name="ob_skip">Lewati</string>
+    <string name="ob_not_now">Nanti saja</string>
+    <string name="ob_start">Mulai</string>
+    <string name="ob_allow">Izinkan</string>
+    <string name="ob_page_of">Langkah %1$d dari %2$d</string>
+    <string name="ob_welcome_title">Telepon dan siaran langsung dengan orang di sekitar</string>
+    <string name="ob_welcome_mesh">Ponsel di sekitar dapat membantu meneruskan siaran langsung agar jangkauannya lebih luas.</string>
+    <string name="ob_welcome_text">Panggilan dan siaran langsung melalui Bluetooth. Tidak perlu internet atau akun.</string>
+    <string name="ob_how_title">Yang dapat Anda lakukan</string>
+    <string name="ob_how_call_title">Telepon orang di sekitar</string>
+    <string name="ob_how_call_text">Suara atau video, dienkripsi dari ujung ke ujung.</string>
+    <string name="ob_how_live_title">Mulai siaran langsung</string>
+    <string name="ob_how_live_text">Bagikan video atau audio kepada semua orang di sekitar.</string>
+    <string name="ob_how_relay_title">Jangkau lebih jauh</string>
+    <string name="ob_how_relay_text">Ponsel lain dapat meneruskan panggilan dan video.</string>
+    <string name="ob_how_private_title">Tanpa akun</string>
+    <string name="ob_how_private_text">Tidak ada data yang melewati server.</string>
+    <string name="ob_perm_title">Izinkan akses</string>
+    <string name="ob_perm_text">Anda dapat mengubahnya nanti melalui setelan Android.</string>
+    <string name="ob_perm_nearby_title">Perangkat di sekitar</string>
+    <string name="ob_perm_nearby_text">MeshLive menggunakan Bluetooth untuk menemukan dan terhubung dengan orang di sekitar.</string>
+    <string name="ob_perm_location_title">Lokasi</string>
+    <string name="ob_perm_location_text">Android versi lama memerlukan izin ini untuk Bluetooth. MeshLive tidak pernah membaca lokasi Anda.</string>
+    <string name="ob_perm_camera_title">Kamera</string>
+    <string name="ob_perm_camera_text">Untuk panggilan video dan siaran langsung.</string>
+    <string name="ob_perm_mic_title">Mikrofon</string>
+    <string name="ob_perm_mic_text">Untuk panggilan dan audio langsung.</string>
+    <string name="ob_perm_notif_title">Notifikasi</string>
+    <string name="ob_perm_notif_text">Agar ponsel Anda berdering saat seseorang menelepon.</string>
+    <string name="ob_perm_allowed">Diizinkan</string>
+    <string name="ob_perm_missing">Belum diizinkan</string>
+    <string name="ob_name_title">Sembunyikan nama ponsel Anda</string>
+    <string name="ob_name_text">Perangkat di sekitar akan melihat ponsel Anda sebagai \"Phone\", bukan nama aslinya. Ini juga memungkinkan Mac dan PC menelepon Anda tanpa permintaan pemasangan. Perangkat Bluetooth lain (seperti headphone) juga akan melihat nama \"Phone\". Anda dapat mengubahnya kapan saja di Setelan &gt; Privasi.</string>
+    <string name="ob_name_hide">Sembunyikan nama</string>
+    <string name="ob_name_keep">Pertahankan nama saya</string>
+    <string name="ob_bg_title">Tetap bekerja saat layar mati</string>
+    <string name="ob_bg_text">Memungkinkan panggilan berdering dan video terus berjalan saat layar mati.</string>
+    <string name="ob_bg_allowed">Selesai. MeshLive dapat terus bekerja saat layar mati.</string>
+    <string name="ob_bg_declined">Tidak diizinkan. Anda dapat mengubahnya nanti di Setelan.</string>
+    <string name="ob_ready_title">Semuanya siap</string>
+    <string name="ob_ready_text">Untuk menelepon: buka MeshLive di kedua ponsel, jaga jarak sekitar 20 m, lalu ketuk nama orang tersebut di Panggilan.</string>
+</resources>
