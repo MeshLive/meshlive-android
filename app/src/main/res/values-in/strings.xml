@@ -163,7 +163,7 @@
     <string name="relay_helping_text">Membantu panggilan di sekitar</string>
     <string name="relay_stop_action">Berhenti</string>
     <string name="experimental_relayed_calls">Panggilan yang diteruskan (beta)</string>
-    <string name="experimental_relayed_calls_description" formatted="false">Eksperimental. Izinkan ponsel di sekitar membantu meneruskan panggilan pribadi ke jarak yang lebih jauh. Ponsel yang membantu dapat melihat ponsel mana yang terhubung dan kapan, tetapi tidak dapat mendengar atau melihat panggilan. Beberapa setelan privasi membatasi kompatibilitas. Bantuan dijeda saat baterai di bawah 20%% kecuali sedang diisi daya, serta saat Penghemat Baterai aktif. Panggilan dan siaran Anda sendiri diprioritaskan.</string>
+    <string name="experimental_relayed_calls_description" formatted="false">Eksperimental. Izinkan ponsel di sekitar membantu meneruskan panggilan pribadi ke jarak yang lebih jauh. Ponsel yang membantu dapat melihat ponsel mana yang terhubung dan kapan, tetapi tidak dapat mendengar atau melihat panggilan. Beberapa setelan privasi membatasi kompatibilitas. Bantuan dijeda saat baterai di bawah 20% kecuali sedang diisi daya, serta saat Penghemat Baterai aktif. Panggilan dan siaran Anda sendiri diprioritaskan.</string>
     <string name="relayed_calls_help">Teruskan panggilan untuk orang lain</string>
     <string name="relayed_calls_consent">Terima panggilan yang diteruskan</string>
     <string name="relayed_calls_prompt_title">Panggilan yang diteruskan</string>
