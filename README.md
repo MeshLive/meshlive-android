@@ -111,6 +111,7 @@ No accounts, no ads, no analytics, no servers. Calls and streams are encrypted, 
 | Document | What it covers |
 | --- | --- |
 | [User guide](docs/user-guide.md) | Install, update and verify the app, use it, common questions |
+| [Panduan pengguna (Bahasa Indonesia)](docs/user-guide-id.md) | Panduan singkat memasang, memperbarui, dan mulai menggunakan MeshLive |
 | [Privacy](docs/privacy.md) | What nearby phones can see, what is hidden, and the known limits |
 | [Supported phones](docs/devices.md) | Which phones have been tested and how it went; report yours |
 
