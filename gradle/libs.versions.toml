@@ -15,7 +15,7 @@ zxingAndroidEmbedded = "4.3.0"
 # build.gradle.kts (plugin classpath) and app/build.gradle.kts (lint, test platform); see bundle buildtool-patched.
 # Drop an entry once the plugin requests a patched version itself.
 buildToolGuava = "33.7.2-jre"
-buildToolBouncyCastle = "1.85"
+buildToolBouncyCastle = "1.87"
 buildToolJdom2 = "2.0.6.1"
 buildToolJose4j = "0.9.6"
 buildToolCommonsLang3 = "3.18.0"
