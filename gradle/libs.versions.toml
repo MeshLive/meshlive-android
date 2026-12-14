@@ -8,7 +8,7 @@ appcompat = "1.7.1"
 material = "1.14.0"
 activity = "1.8.0"
 constraintlayout = "2.2.2"
-cameraViewfinder = "1.6.1"
+cameraViewfinder = "1.7.0"
 zxingAndroidEmbedded = "4.3.0"
 # Build tools' own libraries, never in the app: patched releases for known advisories (OSV) in the versions the
 # Android Gradle Plugin's classpath, its lint tool and its connected-test platform request. Applied by the root
