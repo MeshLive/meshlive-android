@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Call blocking (CallBlocking.kt, CallBlockingUi.kt, BlockedPeopleActivity.kt). Local only. -->
+<resources>
+    <string name="block_unknown_callers">مسدودکردن تماس‌گیرنده‌های ناشناس</string>
+    <string name="block_unknown_callers_description">تماس‌هایی که مخاطب تأییدشده شناخته نشوند، بدون زنگ‌خوردن مسدود می‌شوند و در «اخیر» می‌آیند. ممکن است برخی مخاطبین ذخیره‌شده هم اگر نتوان شناسایشان کرد مسدود شوند؛ می‌توانید به آن‌ها زنگ بزنید. اگر مخاطبین ذخیره‌شده خوانده نشوند، ممکن است تماس‌ها همچنان زنگ بزنند.</string>
+    <string name="blocked_people_action">افراد مسدودشده</string>
+    <string name="blocked_people_title">افراد مسدودشده</string>
+    <string name="blocked_people_intro">تماس‌های مسدودشده زنگ نمی‌زنند و پخش‌های زندهٔ مسدودشده روی این گوشی پنهان می‌شوند. کسی وقتی مسدودش می‌کنید خبر نمی‌شود.</string>
+    <string name="blocked_people_empty_title">هیچ‌کس مسدود نیست</string>
+    <string name="blocked_people_empty_text">از «اخیر» (فشردن و نگه‌داشتن یک ردیف)، از یک مخاطب، یا با «رد و مسدودکردن» روی تماس ورودی کسی را مسدود کنید.</string>
+    <string name="blocked_people_row_since">مسدودشده %1$s</string>
+    <string name="blocked_people_row_description">%1$s، مسدودشده</string>
+    <string name="blocked_people_unblock">رفع مسدودی</string>
+    <string name="blocked_people_unblock_title">مسدودی %1$s برداشته شود؟</string>
+    <string name="blocked_people_unblock_message">تماس‌هایش دوباره زنگ می‌زند و پخش‌های زنده‌اش در «زنده» دیده می‌شوند.</string>
+    <string name="blocked_people_unblocked">مسدودی %1$s برداشته شد</string>
+    <string name="blocked_people_unreadable">فهرست مسدودی خوانده نمی‌شود. تا بازنشانی‌اش نکنید تماس‌ها مسدود نمی‌شوند.</string>
+    <string name="block_list_unreadable_title">فهرست مسدودی خوانده نمی‌شود</string>
+    <string name="block_failed_unreadable">این مسدودسازی ذخیره نشد چون فهرست مسدودی خوانده نمی‌شود، پس تماس‌ها مسدود نمی‌شوند. بازنشانی، مسدودی همه را برمی‌دارد؛ بعد می‌توانید دوباره افراد را مسدود کنید.</string>
+    <string name="block_list_reset_done">فهرست مسدودی بازنشانی شد</string>
+    <string name="block_list_reset_failed">فهرست مسدودی بازنشانی نشد. دوباره امتحان کنید.</string>
+    <string name="blocked_people_reset_title">فهرست مسدودی بازنشانی شود؟</string>
+    <string name="blocked_people_reset_message">مسدودی همه برداشته می‌شود و می‌توانید دوباره افراد را مسدود کنید.</string>
+    <string name="blocked_people_reset_action">بازنشانی</string>
+    <string name="block_action">مسدود</string>
+    <string name="block_title">%1$s مسدود شود؟</string>
+    <string name="block_message">پخش‌های زنده‌اش پنهان می‌شود. وقتی MeshLive بتواند گوشی او را بشناسد تماس‌ها مسدود می‌شود. تماس‌هایی که شناسهٔ موقت دارند ممکن است همچنان زنگ بزنند؛ برای توقف آن‌ها هم «مسدودکردن تماس‌گیرنده‌های ناشناس» را روشن کنید. به او خبر نمی‌شود.</string>
+    <string name="block_done">%1$s مسدود شد</string>
+    <string name="block_already">%1$s از قبل مسدود است</string>
+    <string name="block_full">فهرست مسدودی پر است. اول مسدودی کسی را بردارید.</string>
+    <string name="block_failed">مسدودسازی ذخیره نشد. الان فهرست مسدودی خوانده نمی‌شود.</string>
+    <string name="block_decline_and_block">رد و مسدود</string>
+    <string name="block_declined_and_blocked">رد و مسدودشدن %1$s</string>
+    <string name="block_not_possible_title">رد شد، اما مسدود نشد</string>
+    <string name="block_not_possible_message">شناسهٔ موقت این تماس‌گیرنده را نمی‌توان برای تماس‌های بعدی مسدود کرد. برای توقف تماس‌های افراد بیرون از مخاطبین تأییدشده‌تان «مسدودکردن تماس‌گیرنده‌های ناشناس» را روشن کنید.</string>
+    <string name="block_turn_on_unknown">مسدودکردن همهٔ تماس‌گیرنده‌های ناشناس</string>
+    <string name="block_unknown_turned_on">«مسدودکردن تماس‌گیرنده‌های ناشناس» روشن است</string>
+    <string name="recent_blocked_call">تماس مسدودشده</string>
+    <string name="recent_blocked_call_detail">ردشده، %1$s</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Onboarding step "keep helping in the background" and the same offer from Settings / an always-on role. -->
+    <string name="onboarding_bg_title">در پس‌زمینه به کمک ادامه بدهید</string>
+    <string name="onboarding_bg_intro">یک گوشی در مش فقط تا وقتی روشن و در حال اجراست کمک می‌کند. برای آنکه با صفحهٔ خاموش، تماس یا پخش زنده‌ای را ادامه دهد، اندروید باید اجازه دهد این برنامه در پس‌زمینه کار کند.</string>
+    <string name="onboarding_bg_cost_title">هزینه‌اش چیست</string>
+    <string name="onboarding_bg_cost_text">برنامه در حالی که تماس، پخش زنده یا بازپخشی فعال است باتری بیشتری مصرف می‌کند. وقتی هیچ‌کدام فعال نیست، در پس‌زمینه هیچ کاری نمی‌کند.</string>
+    <string name="onboarding_bg_warning_title">باتری و دما</string>
+    <string name="onboarding_bg_warning_text">دست‌به‌دست‌کردن تماس‌ها و پخش‌های زنده باتری بیشتری مصرف می‌کند و ممکن است گوشی را گرم کند. می‌توانید دسترسی پس‌زمینه را در تنظیمات باتری اندروید تغییر دهید.</string>
+    <string name="onboarding_bg_allow">اجازهٔ اجرا در پس‌زمینه</string>
+    <string name="onboarding_bg_skip">فعلاً نه</string>
+    <string name="onboarding_bg_done">ادامه</string>
+    <string name="onboarding_bg_allowed">اجازه داده شد. این گوشی می‌تواند در پس‌زمینه به کمک ادامه دهد.</string>
+    <string name="onboarding_bg_declined">اجازه داده نشد. بعداً می‌توانید از تنظیمات اجازه دهید.</string>
+    <string name="battery_exemption_dialog_title">اجازهٔ اجرا در پس‌زمینه داده شود؟</string>
+    <string name="battery_exemption_dialog_text">برای ادامهٔ تماس‌ها و ویدیوها با صفحهٔ خاموش، اندروید باید اجازه دهد این برنامه در پس‌زمینه اجرا شود. در حالی که تماس، ویدیوی زنده یا بازپخشی فعال است باتری بیشتری مصرف می‌کند. می‌توانید در تنظیمات باتری اندروید برگردانیدش.</string>
+    <string name="battery_exemption_dialog_allow">ادامه</string>
+    <string name="battery_exemption_dialog_skip">فعلاً نه</string>
+</resources>

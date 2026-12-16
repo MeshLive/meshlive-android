@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Status lines and short dialogs that were hard-coded English in Kotlin (cosmetics pass 2026-10-21). Plain words; the
+     technical reason, where there is one, goes to the log instead. Debug/benchmark-only lines stay in code. -->
+<resources>
+    <string name="status_line_bluetooth_off">بلوتوث خاموش است.</string>
+    <string name="status_search_wait">اندروید دفعات جست‌وجوی برنامه‌ها را محدود می‌کند. %1$d ثانیه دیگر دوباره جست‌وجو می‌شود.</string>
+    <string name="status_turn_on_bluetooth">برای ادامه بلوتوث را روشن کنید.</string>
+    <string name="status_no_bluetooth">این گوشی بلوتوث را پشتیبانی نمی‌کند.</string>
+    <string name="status_bluetooth_off_retry">بلوتوث را روشن کنید، بعد دوباره امتحان کنید.</string>
+    <string name="status_ready_live">آماده است. پخش زنده شروع کنید یا پخش‌های زنده را پیدا کنید.</string>
+    <string name="status_too_hot">گوشی شما زیادی داغ شده. پیش از شروع ویدیو بگذارید خنک شود.</string>
+
+    <!-- Going live -->
+    <string name="live_status_bluetooth_off">بلوتوث خاموش است. وقتی بلوتوث روشن شود پخشتان برمی‌گردد.</string>
+    <string name="live_status_bluetooth_back">بلوتوث دوباره روشن شد. پخش شما دوباره دیده می‌شود.</string>
+    <string name="live_status_paused_viewers">متوقف شد. تماشاگران وصل می‌مانند.</string>
+    <string name="live_status_paused_audio">متوقف شد. میکروفون خاموش است. شنوندگان وصل می‌مانند.</string>
+    <string name="live_status_resuming">از سر گرفتن…</string>
+    <string name="live_status_resumed">دوباره زنده‌اید.</string>
+    <string name="live_status_waiting">زنده‌اید. در انتظار تماشاگران.</string>
+    <string name="live_status_no_viewer">هنوز هیچ تماشاگری آماده نیست.</string>
+    <string name="live_status_failed">پخش شروع نشد. دوباره امتحان کنید.</string>
+    <string name="live_camera_size">دوربین %1$s اندازهٔ این پخش را نمی‌پذیرد. پیش از شروع، دوربین را برگردانید.</string>
+    <string name="camera_failed">دوربین راه نیفتاد. برنامه‌های دیگر دوربین را ببندید و دوباره امتحان کنید.</string>
+    <string name="relay_failed">بازپخش ویدیو شروع نشد. دوباره امتحان کنید.</string>
+
+    <!-- Watching -->
+    <string name="watch_rejoining">راه دیگری برای رسیدن به پخش پیدا شد. در حال اتصال دوباره…</string>
+    <string name="watch_connection_lost">اتصال قطع شد. دنبال پخش می‌گردم…</string>
+    <string name="watch_stream_lost">پخش از دست رفت. پخش‌های اطراف نشان داده می‌شود.</string>
+    <string name="watch_cannot_play">این گوشی نمی‌تواند این پخش را پخش کند.</string>
+    <string name="watch_stream_full">این پخش الان پر است. وقتی جا باز شود به‌صورت در دسترس نشان داده می‌شود.</string>
+    <string name="watch_joining">در حال پیوستن به %1$s…</string>
+    <string name="watch_reconnecting">اتصال دوباره به همان پخش…</string>
+    <string name="watch_failed">تماشا شروع نشد. دوباره امتحان کنید.</string>
+
+    <!-- Calls -->
+    <string name="call_no_video_support">ویدیو روی این گوشی پشتیبانی نمی‌شود.</string>
+    <string name="call_waiting_for_messages">اول یک تبادل پیام تمام می‌شود. کمی بعد دوباره همان شخص را بزنید.</string>
+    <string name="call_incoming_busy">تماسی در حال ورود است. کمی بعد دوباره امتحان کنید.</string>
+    <string name="call_choose_title">تماس با %1$s</string>
+    <string name="call_couldnt_start">تماس شروع نشد. دوباره امتحان کنید.</string>
+
+    <!-- Wi-Fi advice (WifiCoexistence) -->
+    <string name="wifi_advice_title">برای ویدیوی روان‌تر Wi-Fi را خاموش کنید</string>
+    <string name="wifi_advice">اتصال Wi-Fi روی ۲٫۴ گیگاهرتز ممکن است بلوتوث را کند کند. برای بهبود ویدیو، شبکهٔ ۵ گیگاهرتز را امتحان کنید یا Wi-Fi را خاموش کنید.</string>
+    <string name="wifi_advice_continue">به‌هرحال ادامه بده</string>
+
+    <!-- "You appear as" (OwnNearbyName): the made-up name people nearby see for this phone. -->
+    <string name="appear_as">به‌صورت %1$s دیده می‌شوید</string>
+    <string name="appear_as_rotating">به‌صورت %1$s دیده می‌شوید · هر ۱۵ دقیقه عوض می‌شود</string>
+    <string name="appear_as_info_title">نام شما در اطراف</string>
+    <string name="appear_as_info">برای حفظ حریم خصوصی‌تان، گوشی‌تان به افراد اطراف یک شناسهٔ تصادفی نشان می‌دهد که هر ۱۵ دقیقه عوض می‌شود، و آنها از روی آن نامی ساختگی می‌بینند. نام واقعی‌تان، اگر گذاشته باشید، فقط رمزگذاری‌شده برای کسانی که انتخاب می‌کنید فرستاده می‌شود (تنظیمات › نام شما).</string>
+    <string name="settings_name_not_set_rotating">تنظیم نشده</string>
+
+    <!-- Chat attachments -->
+    <string name="attach_cannot_open_type">این نوع پرونده را اینجا نمی‌توان باز کرد.</string>
+    <string name="attach_no_app">هیچ برنامه‌ای روی این گوشی نمی‌تواند این پرونده را باز کند.</string>
+</resources>

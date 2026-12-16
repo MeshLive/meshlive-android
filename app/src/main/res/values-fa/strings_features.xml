@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Settings > Features for connectivity (FeatureCatalog.kt, ConnectivityFeatures.kt, FeatureSettingsBlock.kt).
+     Names are prefixed feat_ so they never collide with the call features' feature_* strings. -->
+<resources>
+    <!-- LE CoC to GATT safety net (CocAutoGatt.kt, phone test T6) -->
+    <string name="feat_coc_auto_gatt">بازگشت به پیوند سازگار</string>
+    <string name="feat_coc_auto_gatt_description">برخی گوشی‌های قدیمی بعد از حدود ۱۵ بار استفاده، تا بلوتوث از نو راه‌اندازی نشود، پیوند سریع Bluetooth LE (‏L2CAP) را نمی‌پذیرند. با روشن‌بودن این گزینه، وقتی L2CAP کار نمی‌کند این گوشی تماس‌هایش را به پیوند GATT کندتر و سازگارتر می‌برد و به شما می‌گوید. گوشی‌هایی که از قبل از GATT استفاده می‌کنند هم در فهرست تماس‌تان می‌آیند. فقط وقتی مهم است که پیوند L2CAP را در «پیشرفته» انتخاب کرده باشید.</string>
+
+    <!-- Dual listening (DualListening.kt, phone test T12) -->
+    <string name="feat_dual_listening">گوش‌دادن روی هر دو پیوند</string>
+    <string name="feat_dual_listening_description">تماس‌ها را روی هر دو نوع اتصال Bluetooth LE بپذیرد و در صورت نیاز با اتصال سازگارتر دوباره تلاش کند. وقتی L2CAP در «پیشرفته» انتخاب شده باشد اعمال می‌شود.</string>
+
+    <!-- Classic without pairing (ClassicBondFree.kt, phone test T7) -->
+    <string name="feat_classic_bond_free">بلوتوث کلاسیک بدون جفت‌شدن</string>
+    <string name="feat_classic_bond_free_description">تماس‌ها و پخش‌های بلوتوث کلاسیک بدون جفت‌کردن گوشی‌ها در تنظیمات اندروید کار می‌کنند. احوال‌پرسی امضاشده و رمزگذاری خود برنامه از پیوند محافظت می‌کنند. روی هر دو گوشی روشنش کنید. اولین تماس با گوشی‌ای که این گوشی ندیده، دو دقیقه آن گوشی را برای دستگاه‌های بلوتوثی اطراف پیداپذیر می‌کند؛ اندروید پیش از آن از شما می‌پرسد.</string>
+    <string name="feat_classic_dialog_title">اتصال بدون جفت‌شدن</string>
+    <string name="feat_classic_dialog_message">وقتی روشن است، گوشی‌ای که برای تماس کلاسیک آماده است ممکن است از اندروید بخواهد دو دقیقه برای دستگاه‌های بلوتوثی اطراف پیداپذیر شود تا گوشی دیگری بار اول آن را پیدا کند. تا پیداپذیر است، هر کسی در اطراف می‌تواند نام بلوتوثش را ببیند. اندروید همیشه اول از شما می‌پرسد و برنامه همچنان هر اتصال را احراز هویت می‌کند.\n\nهر دو گوشی باید این را روشن کنند. پخش‌ها فقط به گوشی‌هایی می‌رسد که این گوشی از قبل دیده باشد.</string>
+    <string name="feat_classic_dialog_confirm">روشن کردن</string>
+
+    <!-- iPhone discovery (CompactDiscoveryAnnouncement.kt, phone test T8) -->
+    <string name="feat_iphone_discovery">پیداکردن آیفون‌ها</string>
+    <string name="feat_iphone_discovery_description">به‌علاوه به دنبال اعلان کوتاهی بگردد که آیفون وقتی برنامهٔ MeshLive‌اش باز است می‌فرستد، تا تماس‌گیرنده‌ها، تماشاگران و پخش‌های آیفون در فهرست‌ها بیایند. جست‌وجو یک صافی اسکن بیشتر مصرف می‌کند. آیفونی که برنامه‌اش در پس‌زمینه است پیدا نمی‌شود. اعلان خودتان و همهٔ بررسی‌های امنیتی دست‌نخورده می‌مانند.</string>
+
+    <!-- Find PCs (PcAnnouncement.kt, Design QW; Experimental) -->
+    <string name="feat_find_pcs">پیداکردن رایانه‌ها (آزمایشی)</string>
+    <string name="feat_pc_streams">پخش زندهٔ رایانه (آزمایشی)</string>
+    <string name="feat_pc_streams_description">با روشن‌بودن «پیداکردن رایانه‌ها»، به رایانه‌ها اجازه دهید به پخش زنده‌تان بپیوندند و پخش‌های زندهٔ رایانه‌ها را نشان دهید. به گوشی‌ای نیاز دارد که اعلان‌های بلوتوثی طولانی‌تر را بگیرد. بررسی‌های هویت و رمزگذاری دست‌نخورده می‌مانند.</string>
+    <string name="feat_find_pcs_description">به‌علاوه به دنبال اعلان کوتاهی بگردد که رایانهٔ ویندوزی می‌فرستد، تا رایانه‌ای که MeshLive را اجرا می‌کند در فهرست تماس بیاید. جست‌وجو یک صافی اسکن بیشتر مصرف می‌کند و به اعلان‌های طولانی‌تر هم گوش می‌دهد، و فقط روی گوشی‌ای کار می‌کند که بلوتوثش آن‌ها را پشتیبانی کند. به روشن‌بودن شناسه‌های چرخان تماس نیاز دارد. اعلان خودتان و همهٔ بررسی‌های امنیتی دست‌نخورده می‌مانند.</string>
+
+    <!-- Share app nearby (OfflineAppShare.kt, phone test T9) -->
+    <string name="feat_share_app_nearby">«هم‌رسانی برنامه در اطراف» را در «درباره» و به‌روزرسانی‌ها نشان بده</string>
+    <string name="feat_share_app_nearby_description">«هم‌رسانی برنامه در اطراف» را به «درباره» و به‌روزرسانی‌ها در تنظیمات اضافه می‌کند. این گوشی شبکهٔ Wi-Fi Direct خودش و یک صفحهٔ دانلود راه می‌اندازد و دو کد نشان می‌دهد که گوشی دیگری اسکن می‌کند تا بی‌اینترنت به آن بپیوندد و برنامه را دانلود کند. بعد از ۱۰ دقیقه می‌ایستد و در حین پخش یا تماس راه نمی‌افتد، چون Wi-Fi Direct بلوتوث را کند می‌کند.</string>
+
+    <!-- Native libopus call audio (NativeOpusCodec.kt, phone test T10) -->
+    <string name="feat_native_opus">صدوی تماس با بازیابی خطا</string>
+    <string name="feat_native_opus_description">تماس‌ها از کدک گفتاری Opusِ ساخته‌شده در خود برنامه استفاده می‌کنند، تنظیم‌شده برای صدا، با تصحیح و پوشان‌دادن خطا وقتی بسته‌ها گم می‌شوند. گوشی مقابل چیزی تازه لازم ندارد. کمی زمان پردازنده بیشتر می‌گیرد و اگر کتابخانه راه نیفتد، تماس‌ها به کدک خود گوشی برمی‌گردند. روی تماس‌هایی اعمال می‌شود که بعد از تغییر این گزینه شروع شده باشند.</string>
+    <!-- Hidden identities, the BMH3 handshake (Bmh3.kt, phone test T14). On by default since 0.2.0-beta. -->
+    <string name="feat_bmh3">شناسه‌ام را از غریبه‌ها پنهان کن</string>
+    <string name="feat_bmh3_description">هنگام وصل‌شدن به گوشی‌های دیگر از حریم خصوصی محافظت می‌کند. نسخه‌های قدیمی‌تر یا گوشی‌هایی که این محافظت را خاموش کرده‌اند ممکن است وصل نشوند. پذیرفتن تماس همچنان می‌تواند بگذارد طرف مقابل گوشی شما را بشناسد.</string>
+    <!-- Pseudonymous stranger identities on top of the BMH3 handshake (Bmh3Pseudonyms.kt, phone test T15). On by default since 0.2.0-beta. -->
+    <string name="feat_bmh3_pseudonyms">برای هر غریبه هویتی تازه</string>
+    <string name="feat_bmh3_pseudonyms_description">با کسانی که تأیید نکرده‌اید از شناسهٔ موقت استفاده می‌کند. مخاطبین تأییدشده و هر که تماسی را که پذیرفته‌اید در دست دارد (که ممکن است گوشیِ بازپخش‌کننده باشد)، شناسهٔ همیشگی شما را می‌گیرند. هر دو گوشی تنظیمات سازگار لازم دارند. تبادل پیام به مخاطب تأییدشده نیاز دارد. پخش‌های زنده پوشش داده نمی‌شوند: تا وقتی پخشی می‌فرستید، تماشا می‌کنید یا بازپخش می‌کنید، هر کسی در اطراف با تجهیزات رادیویی می‌تواند شناسهٔ همیشگی شما را ضبط کند.</string>
+    <string name="call_verify_after_reveal">وقتی جواب داد و هویتش تأیید شد، می‌توانید این شخص را تأیید کنید.</string>
+    <!-- Wi-Fi carriers (Design WF, WifiFeatures.kt). Master 00-MASTER section 6 text. -->
+    <string name="settings_card_wifi">Wi-Fi</string>
+    <string name="feat_wifi_carrier">وقتی کمک می‌کند از Wi-Fi استفاده کن</string>
+    <string name="feat_wifi_carrier_description">وقتی هر دو گوشی پشتیبانی کنند، تماس‌ها و پخش‌های زنده بعد از وصل‌شدن به Wi-Fi می‌روند. بلوتوث همچنان پیدا و وصل می‌کند و اگر Wi-Fi از کار بیفتد دوباره دست می‌گیرد. اگر وسط تماس یا پخش زنده روشنش کنید، از تماس بعدی کار می‌کند. هنگام جابه‌جایی تماس یا پخش به Wi-Fi، هر دو گوشی چند لحظه یک نام Wi-Fi یک‌بارمصرف اعلام می‌کنند. تا وقتی پیوند Wi-Fi باز است، گوشی مقابل می‌تواند به برنامه‌های دیگر این گوشی که اتصال شبکه از هر شبکه‌ای می‌پذیرند برسد. در پخش زنده آن گوشی مقابل می‌تواند هر غریبه‌ای باشد که پخش شما را تماشا می‌کند یا پخشش را تماشا می‌کنید، پس وقتی با کسانی که نمی‌شناسید پخش می‌کنید این را خاموش نگه دارید. تا روشن است، هر که نزدیک پخش زنده‌ای که در آن هستید گوش می‌دهد، و گوشی‌های کنار این گوشی وقتی تماسی را بازپخش می‌کند، می‌توانند ببینند از چه نسخهٔ MeshLive استفاده می‌کنید.</string>
+    <!-- Shown only on Android 11 and 12 (API 30-32), appended to the description after one space [R M-12]. -->
+    <string name="feat_wifi_carrier_needs_wider_reach">روی این نسخهٔ اندروید به «بردِ بیشتر» هم نیاز دارد.</string>
+    <string name="feat_wifi_wider_reach">بردِ بیشتر روی Wi-Fi</string>
+    <string name="feat_wifi_wider_reach_description">افراد را روی Wi-Fi هم پیدا و وصل می‌کند، دورتر و سریع‌تر، حتی وقتی بلوتوث مسدود است. باتری بیشتری مصرف می‌کند. دستگاه‌های Wi-Fi اطراف می‌بینند که این گوشی از Wi-Fi Aware استفاده می‌کند. نام Wi-Fi آن دست‌کم هر ۳۰ دقیقه عوض می‌شود؛ تا وقتی پیوند Wi-Fi باز است، ممکن است نشانی Wi-Fi‌اش عوض نشود. هر گوشیِ اطرافی می‌تواند پیش از اثبات اینکه چه کسی است پیوند Wi-Fi به آن باز کند، و تا پیوند Wi-Fi باز است گوشی مقابل می‌تواند به برنامه‌های دیگر این گوشی که اتصال شبکه از هر شبکه‌ای می‌پذیرند برسد.</string>
+    <string name="feat_wifi_direct">Wi-Fi Direct برای گوشی‌ها و رایانه‌های بی‌ Wi-Fi Aware</string>
+    <string name="feat_wifi_direct_description">می‌گذارد این گوشی روی Wi-Fi Direct وصل شود. دستگاه‌های اطراف می‌توانند نام Wi-Fi Direct این گوشی «%1$s» را ببینند و ممکن است از روی نشانی Wi-Fi Direct آن، از تماسی تا تماس دیگرش را بشناسند. تا پیوند Wi-Fi Direct باز است، نام شبکه‌اش الگویی دارد که MeshLive را نشان می‌دهد و دستگاهی اطرافی می‌تواند به این گوشی دعوت‌نامهٔ اتصال بفرستد. تا پیوند Wi-Fi باز است، گوشی مقابل می‌تواند به برنامه‌های دیگر این گوشی که اتصال شبکه از هر شبکه‌ای می‌پذیرند برسد.</string>
+    <string name="feat_wifi_direct_description_unnamed">می‌گذارد این گوشی روی Wi-Fi Direct وصل شود. دستگاه‌های اطراف می‌توانند نام Wi-Fi Direct این گوشی را ببینند و ممکن است از روی نشانی Wi-Fi Direct آن، از تماسی تا تماس دیگرش را بشناسند. تا پیوند Wi-Fi Direct باز است، نام شبکه‌اش الگویی دارد که MeshLive را نشان می‌دهد و دستگاهی اطرافی می‌تواند به این گوشی دعوت‌نامهٔ اتصال بفرستد. تا پیوند Wi-Fi باز است، گوشی مقابل می‌تواند به برنامه‌های دیگر این گوشی که اتصال شبکه از هر شبکه‌ای می‌پذیرند برسد.</string>
+    <!-- Drafted by A6: permission and Location prompts of the Wi-Fi switches (reviewer approves wording). -->
+    <string name="wifi_permission_denied">اجازه لازم است. گزینهٔ Wi-Fi خاموش می‌ماند. می‌توانید در تنظیمات همین برنامه اجازه دهید.</string>
+    <string name="wifi_permission_precise">موقعیت دقیق لازم است. روی این نسخهٔ اندروید، کشف Wi-Fi فقط با موقعیت دقیق کار می‌کند؛ برنامه هرگز نمی‌خواند که کجا هستید. گزینهٔ Wi-Fi خاموش می‌ماند. می‌توانید در تنظیمات همین برنامه اجازه دهید.</string>
+    <string name="wifi_open_app_settings">بازکردن تنظیمات برنامه</string>
+    <!-- Reviewer amendment 4: a stored ON whose permission or Location is missing. -->
+    <string name="wifi_needs_permission">فعال نیست: اجازه‌ای کم دارد. خاموش و روشنش کنید تا اجازه دهید.</string>
+    <string name="wifi_needs_location">فعال نیست: موقعیت مکانی خاموش است. برای استفاده، موقعیت مکانی را روشن کنید.</string>
+    <!-- Android 11 and 12 only, the carrier switch on and Wider reach off [R M-12]. -->
+    <string name="wifi_needs_wider_reach">روی این نسخهٔ اندروید بدون «بردِ بیشتر روی Wi-Fi» فعال نمی‌شود.</string>
+    <string name="wifi_location_title">موقعیت مکانی را روشن کنید</string>
+    <string name="wifi_location_message">در اندروید ۱۰ تا ۱۲، اندروید کشف Wi-Fi و Wi-Fi Direct را فقط با روشن‌بودن موقعیت مکانی اجازه می‌دهد. برنامه هرگز نمی‌خواند که کجا هستید. موقعیت مکانی را روشن کنید، بعد این گزینه را دوباره بزنید.</string>
+    <string name="wifi_location_open">بازکردن تنظیمات موقعیت مکانی</string>
+    <!-- F-12: a Wi-Fi Direct group whose removal was not confirmed. -->
+    <string name="wifi_direct_group_stuck">یک گروه Wi-Fi Direct بسته نشد. Wi-Fi را خاموش و روشن کنید تا بسته شود.</string>
+    <!-- Drafted by A6: calls list and Link health. -->
+    <string name="people_reach_wifi">اطراف، روی Wi-Fi</string>
+    <string name="link_health_connection_wifi">اتصال: Wi-Fi، بلوتوث %1$s در آماده‌باش</string>
+    <string name="link_health_connection_wifi_only">اتصال: فقط Wi-Fi، بلوتوث وصل نیست</string>
+    <!-- UI-W7: Link health, a call that stays on Bluetooth. %1$s is one of the wifi_not_used_* sentences. -->
+    <string name="link_health_wifi_not_used">Wi-Fi استفاده نشد: %1$s</string>
+    <string name="wifi_not_used_switched_off">«وقتی کمک می‌کند از Wi-Fi استفاده کن» در تنظیمات خاموش است.</string>
+    <string name="wifi_not_used_wider_reach_off">روی این نسخهٔ اندروید به «بردِ بیشتر روی Wi-Fi» در تنظیمات نیاز دارد.</string>
+    <string name="wifi_not_used_wifi_off">روی این گوشی Wi-Fi خاموش است.</string>
+    <string name="wifi_not_used_hotspot">نقطهٔ اتصال این گوشی روشن است.</string>
+    <string name="wifi_not_used_battery_saver">ذخیرهٔ باتری روشن است.</string>
+    <string name="wifi_not_used_battery_low">باتری کم است.</string>
+    <string name="wifi_not_used_heat">این گوشی زیادی داغ است.</string>
+    <string name="wifi_not_used_network_24ghz">این گوشی روی شبکهٔ Wi-Fi دو گیگاهرتز است. شبکهٔ ۵ گیگاهرتز یا خاموش‌کردن Wi-Fi بهتر کار می‌کند.</string>
+    <string name="wifi_not_used_needs_permission">MeshLive اجازه‌ای را که برای Wi-Fi لازم دارد ندارد.</string>
+    <string name="wifi_not_used_needs_location">موقعیت مکانی خاموش است و اندروید در این نسخه آن را برای Wi-Fi لازم دارد.</string>
+    <string name="wifi_not_used_this_phone_unsupported">این گوشی توانش را ندارد.</string>
+    <string name="wifi_not_used_busy">Wi-Fi این گوشی با کار دیگری مشغول است.</string>
+    <string name="wifi_not_used_recent_problem">Wi-Fi لحظه‌ای پیش مشکلی داشت و مدتی مکث کرده است.</string>
+    <string name="wifi_not_used_other_no_wifi">گوشی مقابل Wi-Fi نمی‌دهد.</string>
+    <string name="wifi_not_used_other_busy">Wi-Fi گوشی مقابل مشغول است.</string>
+    <string name="wifi_not_used_other_wifi_off">روی گوشی مقابل Wi-Fi در دسترس نیست.</string>
+    <string name="wifi_not_used_other_battery_or_heat">گوشی مقابل در حال ذخیرهٔ باتری است یا زیادی داغ است.</string>
+    <string name="wifi_not_used_other_network_24ghz">گوشی مقابل روی شبکهٔ Wi-Fi دو گیگاهرتز است.</string>
+    <string name="wifi_not_used_other_declined">گوشی مقابل نپذیرفت.</string>
+    <string name="wifi_not_used_no_common_way">دو گوشی راه مشترک Wi-Fi‌ای برای اتصال ندارند.</string>
+    <string name="wifi_not_used_did_not_hold">Wi-Fi در این تماس دوام نیاورد، پس روی بلوتوث می‌ماند.</string>
+    <!-- UI-W7: the confirmation before Wi-Fi Direct is switched on. %1$s is this phone's own Wi-Fi Direct name. -->
+    <string name="wifi_direct_confirm_title">Wi-Fi Direct روشن شود؟</string>
+    <string name="wifi_direct_confirm_message">وقتی تماسی بتواند از Wi-Fi Direct استفاده کند، این گوشی و گوشی مقابل چند لحظه شبکهٔ کوچک Wi-Fi خودشان را می‌سازند. گوشی‌های اطراف می‌توانند این گوشی را به‌صورت «%1$s» (نام Wi-Fi Direct آن) ببینند و ممکن است از تماسی تا تماس دیگرش را بشناسند. تا پیوند باز است، گوشی مقابل می‌تواند به برنامه‌های دیگر این گوشی که اتصال شبکه می‌پذیرند برسد. بلوتوث پشتیبان می‌ماند.</string>
+    <string name="wifi_direct_confirm_message_unnamed">وقتی تماسی بتواند از Wi-Fi Direct استفاده کند، این گوشی و گوشی مقابل چند لحظه شبکهٔ کوچک Wi-Fi خودشان را می‌سازند. گوشی‌های اطراف می‌توانند این گوشی را با نام Wi-Fi Direct آن (در تنظیمات Wi-Fi Direct اندروید نشان داده می‌شود) ببینند و ممکن است از تماسی تا تماس دیگرش را بشناسند. تا پیوند باز است، گوشی مقابل می‌تواند به برنامه‌های دیگر این گوشی که اتصال شبکه می‌پذیرند برسد. بلوتوث پشتیبان می‌ماند.</string>
+    <string name="wifi_direct_confirm_turn_on">روشن کردن</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Updates: Settings > Features rows (UpdateFeatures.kt), the one-time question, the "Newer version nearby" notice and the
+     update screen (github flavour: UpdateActivity). Wording rule: say what contacts whom and what stays on the phone. -->
+<resources>
+    <string name="feat_check_for_updates">بررسی به‌روزرسانی‌ها</string>
+    <string name="feat_check_for_updates_description">وقتی آنلاین باشید، روزی یک‌بار GitHub را بررسی می‌کند. GitHub نشانی IP و درخواست به‌روزرسانی شما را دریافت می‌کند. به‌روزرسانی‌ها فقط وقتی خودتان بخواهید دانلود می‌شوند.</string>
+    <string name="feat_newer_versions_nearby">از نسخه‌های جدیدترِ اطرافم به من بگو</string>
+    <string name="feat_newer_versions_nearby_description">وقتی دو گوشی به هم وصل می‌شوند، هر کدام در همان احوال‌پرسیِ امضاشده‌ای که از قبل رد و بدل می‌کنند، به دیگری می‌گوید چه نسخه‌ای از MeshLive را اجرا می‌کند (هرگز در چیزی که گوشی پخش می‌کند، نه). اگر گوشیِ وصل‌شده نسخهٔ تازه‌تری داشته باشد، یک یادداشت کوتاه در صفحهٔ خانه می‌بینید؛ هیچ‌چیز دانلود یا نصب نمی‌شود. در پخش زنده این احوال‌پرسی رمزگذاری نمی‌شود، پس هر که در اطراف گوش می‌دهد می‌تواند نسخه را هم بخواند. خاموش‌کردن این گزینه باعث می‌شود گوشی شما هم نسخه‌اش را به دیگران نگوید، به‌جز وقتی «استفاده از Wi-Fi برای اتصال‌های سریع‌تر» روشن باشد: در آن حالت همچنان در پخش‌های زنده و هنگام بازپخش تماس‌ها می‌گوید.</string>
+    <string name="update_nearby_notice">یک دوستِ نزدیک، MeshLive تازه‌تری دارد. برای دیدن راه دریافتش بزنید.</string>
+    <string name="update_available_notice">به‌روزرسانی موجود است: %1$s. برای بررسی بزنید.</string>
+    <string name="update_open_screen">همین حالا بررسی کن</string>
+    <string name="update_ask_title">وقتی آنلاین هستم، به‌روزرسانی‌ها بررسی شود؟</string>
+    <string name="update_ask_message">MeshLive می‌تواند روزی یک‌بار، وقتی آنلاین هستید، از GitHub بپرسد که نسخهٔ تازه‌تری منتشر شده یا نه.\n\nآنگاه GitHub نشانی اینترنت گوشی شما و اینکه دربارهٔ MeshLive پرسیده را می‌بیند. هیچ‌چیز دیگری دربارهٔ شما فرستاده نمی‌شود.\n\nتا وقتی نزنید هیچ‌چیز دانلود نمی‌شود و بدون تأیید شما هیچ‌چیز نصب نمی‌شود. هر زمان بخواهید می‌توانید این را در تنظیمات تغییر دهید.</string>
+    <string name="update_ask_yes">بررسی به‌روزرسانی‌ها</string>
+    <string name="update_ask_no">نه، ممنون</string>
+    <string name="update_refused_sdk">این به‌روزرسانی به نسخهٔ تازه‌تری از اندروید نیاز دارد که این گوشی ندارد.</string>
+    <string name="update_busy_media">به‌روزرسانی، تماس یا نشست زندهٔ دیگری در حال اجراست. صبر کنید تمام شود، بعد دوباره امتحان کنید.</string>
+</resources>

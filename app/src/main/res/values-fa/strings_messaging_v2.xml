@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messaging v2 phase 1b (experimental): attachment sheet notes and file-card warnings. Used by the conversation UI (phase 1c). -->
+<resources>
+    <string name="mv2_attach_photo_video">عکس یا ویدیو</string>
+    <string name="mv2_attach_file">پرونده</string>
+    <string name="mv2_attach_original">اصلی</string>
+    <string name="mv2_attach_original_hint">تصویر کامل را نگه می‌دارد. عکس‌های JPEG جزئیات مکان و دوربین را از دست می‌دهند؛ سایر انواع تصویر همان‌طور که هستند فرستاده می‌شوند و ممکن است داده‌های پنهان داشته باشند.</string>
+
+    <string name="mv2_note_photo_reencoded">کوچک شد؛ جزئیات مکان و دوربین حذف شد.</string>
+    <string name="mv2_note_jpeg_metadata_removed">به‌صورت تصویر اصلی فرستاده شد؛ جزئیات مکان و دوربین حذف شد.</string>
+    <string name="mv2_note_original_hidden_data">بدون تغییر فرستاده شد. جزئیات عکس، از جمله مکان، ممکن است همراهش باشد.</string>
+    <string name="mv2_note_animation_kept">برای حفظ پویانمایی بدون تغییر فرستاده شد. ممکن است داده‌های پنهان داشته باشد.</string>
+    <string name="mv2_note_jpeg_unreadable">تصویر را دقیق نمی‌شد کپی کرد، پس به‌جایش کوچک شد.</string>
+    <string name="mv2_note_video_remuxed">بدون جزئیات مکان فرستاده شد. خود ویدیو تغییر نکرده است.</string>
+    <string name="mv2_note_video_as_file">بدون تغییر فرستاده شد. ممکن است جزئیات مکان همراهش باشد.</string>
+    <string name="mv2_note_sent_as_is">همان‌طور که هست فرستاده شد.</string>
+
+    <string name="mv2_file_open">بازکردن</string>
+    <string name="mv2_file_save">ذخیره</string>
+    <string name="mv2_file_show_picture">نمایش تصویر</string>
+    <string name="mv2_file_warning_general">این گونه پرونده از «پیام‌ها» باز نمی‌شود. فقط اگر انتظارش را دارید ذخیره کنید.</string>
+    <string name="mv2_file_warning_dangerous">این پرونده می‌تواند کد نصب یا اجرا کند. «پیام‌ها» هرگز آن را باز نمی‌کند. فقط اگر فرستنده را می‌شناسید و به او اعتماد دارید ذخیره‌اش کنید.</string>
+    <string name="mv2_file_save_anyway">به‌هرحال ذخیره کن</string>
+    <string name="mv2_file_not_openable">این نوع پرونده از «پیام‌ها» باز نمی‌شود</string>
+    <string name="mv2_file_no_app">هیچ برنامه‌ای نمی‌تواند این را نشان دهد</string>
+    <string name="mv2_file_picture_failed">تصویر را نمی‌شد نشان داد</string>
+    <string name="mv2_file_too_large">پرونده از %1$d مگابایت بزرگ‌تر است</string>
+</resources>
