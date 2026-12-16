@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messaging v2 phase 1c (experimental, test_messaging_v2): the Contacts rows and the thread screen. Sentence case, no IDs.
+     The JVM tests read this file, so a key used by MessagingV2ThreadModel.kt must exist here. -->
+<resources>
+    <!-- Contacts rows -->
+    <string name="mv2_ui_nearby_now">همین حالا در اطراف</string>
+    <string name="mv2_ui_verified">تأییدشده</string>
+    <string name="mv2_ui_today">امروز</string>
+    <string name="mv2_ui_yesterday">دیروز</string>
+    <string name="mv2_ui_unread_count">%1$d خوانده‌نشده</string>
+    <string name="mv2_ui_preview_photo">عکس</string>
+    <string name="mv2_ui_preview_video">ویدیو</string>
+    <string name="mv2_ui_preview_voice">پیام صوتی</string>
+    <string name="mv2_ui_preview_file">پرونده</string>
+    <string name="mv2_ui_preview_message">پیام</string>
+    <string name="mv2_ui_preview_you">شما: %1$s</string>
+    <string name="mv2_ui_row_keys_changed">کلیدها عوض شدند. دوباره مقایسه کنید.</string>
+    <string name="mv2_ui_open_thread">بازکردن پیام‌ها با %1$s</string>
+
+    <!-- Notifications: one per conversation; the lock screen shows only the generic line -->
+    <string name="mv2_ui_notify_channel_name">پیام‌ها</string>
+    <string name="mv2_ui_notify_channel_description">پیام‌های تازه از مخاطبانتان. صدا، لرزش و پنجره‌های بازشو در تنظیمات سیستمِ همین کانال تنظیم می‌شوند.</string>
+    <string name="mv2_ui_notify_new_message">پیام تازه</string>
+    <string name="mv2_ui_notify_new_messages">%1$d پیام تازه</string>
+    <string name="mv2_ui_notify_mark_read">خوانده‌شده علامت بزن</string>
+
+    <!-- Message states -->
+    <string name="mv2_ui_state_waiting">در انتظار</string>
+    <string name="mv2_ui_state_sending">در حال فرستادن</string>
+    <string name="mv2_ui_state_delivered">تحویل شد</string>
+    <string name="mv2_ui_state_downloaded">دانلود شد</string>
+    <string name="mv2_ui_state_read">خوانده شد</string>
+    <string name="mv2_ui_state_not_sent">فرستاده نشد</string>
+    <string name="mv2_ui_caption_waiting">در انتظار نزدیک‌شدن %1$s</string>
+    <string name="mv2_ui_caption_sending">در حال فرستادن به %1$s</string>
+    <string name="mv2_ui_caption_delivered">تحویل شد به %1$s، %2$s</string>
+    <string name="mv2_ui_caption_downloaded">دانلود شد توسط %1$s، %2$s</string>
+    <string name="mv2_ui_caption_read">خوانده شد توسط %1$s، %2$s</string>
+    <string name="mv2_ui_caption_not_sent">فرستاده نشد. برای فرستادن دوباره، «تلاش دوباره» را بزنید.</string>
+    <string name="mv2_ui_retry">تلاش دوباره</string>
+
+    <!-- Thread top bar and list -->
+    <string name="mv2_ui_state_nearby">در اطراف</string>
+    <string name="mv2_ui_state_not_nearby">در اطراف نیست</string>
+    <string name="mv2_ui_state_not_verified">هنوز تأیید نشده</string>
+    <string name="mv2_ui_unread_marker">پیام‌های خوانده‌نشده</string>
+    <string name="mv2_ui_empty_thread">هنوز پیامی نیست. هرچه بنویسید وقتی %1$s در اطراف باشد فرستاده می‌شود.</string>
+    <string name="mv2_ui_legacy_kind">پیام قدیمی‌تر: %1$s، %2$s</string>
+    <string name="mv2_ui_disappears_minutes">در %1$d دقیقه ناپدید می‌شود</string>
+    <string name="mv2_ui_disappears_hours">در %1$d ساعت ناپدید می‌شود</string>
+    <string name="mv2_ui_disappears_days">در %1$d روز ناپدید می‌شود</string>
+    <string name="mv2_ui_voice_call">تماس صوتی</string>
+    <string name="mv2_ui_video_call">تماس تصویری</string>
+    <string name="mv2_ui_more">بیشتر</string>
+    <string name="mv2_ui_back">بازگشت</string>
+
+    <!-- Banners and composer -->
+    <string name="mv2_ui_banner_not_contact">%1$s هنوز مخاطب شما نیست. برای فرستادن پیام، او را بیفزایید.</string>
+    <string name="mv2_ui_banner_card_pending">برای شروع گفت‌وگو، کدهای ایمنی گفت‌وگو را با %1$s مقایسه کنید.</string>
+    <string name="mv2_ui_banner_keys_changed">کلیدهای %1$s عوض شد. تا دوباره مقایسه نکنید چیزی فرستاده نمی‌شود.</string>
+    <string name="mv2_ui_banner_peer_older">برنامهٔ %1$s قدیمی‌تر است. برای دریافت باید به‌روزرسانی کند.</string>
+    <string name="mv2_ui_action_add_contact">افزودن مخاطب</string>
+    <string name="mv2_ui_action_compare">مقایسه</string>
+    <string name="mv2_ui_action_accept_keys">پذیرفتن کلیدهای تازه</string>
+    <string name="mv2_ui_action_dismiss">بستن</string>
+    <string name="mv2_ui_accept_keys_title">کلیدهای تازه پذیرفته شود؟</string>
+    <string name="mv2_ui_accept_keys_message">فقط وقتی بپذیرید که کد ایمنی گفت‌وگوی تازه را حضوری با این شخص مقایسه کرده باشید. پیام‌هایی که در انتظار بوده‌اند با کلیدهای تازه دوباره فرستاده می‌شوند.</string>
+    <string name="mv2_ui_composer_hint">پیام</string>
+    <string name="mv2_ui_composer_off_not_contact">برای فرستادن پیام این مخاطب را بیفزایید</string>
+    <string name="mv2_ui_composer_off_card_pending">اول کدهای ایمنی گفت‌وگو را مقایسه کنید</string>
+    <string name="mv2_ui_composer_off_keys_changed">برای فرستادن پیام، کلیدها را مقایسه کنید</string>
+    <string name="mv2_ui_send">فرستادن</string>
+    <string name="mv2_ui_attach">پیوست</string>
+    <string name="mv2_ui_voice_hold">برای ضبط پیام صوتی نگه دارید</string>
+    <string name="mv2_ui_voice_recording">در حال ضبط %1$s. برای فرستادن رها کنید.</string>
+    <string name="mv2_ui_voice_cancelled">پیام صوتی لغو شد</string>
+    <string name="mv2_ui_voice_too_short">برای ضبط، بیشتر نگه دارید</string>
+    <string name="mv2_ui_voice_permission">برای ضبط پیام صوتی، اجازهٔ میکروفون بدهید</string>
+    <string name="mv2_ui_preparing">آماده‌سازی فرستادن</string>
+    <string name="mv2_ui_send_failed">فرستاده نشد: %1$s</string>
+    <string name="mv2_ui_send_full">ذخیرهٔ پیام‌ها پر است. چیزی را پاک کنید و دوباره امتحان کنید.</string>
+    <string name="mv2_ui_file_gone">پرونده دیگر روی این گوشی نیست. دوباره انتخابش کنید.</string>
+
+    <!-- Attach sheet -->
+    <string name="mv2_ui_attach_title">فرستادن</string>
+    <string name="mv2_ui_attach_original">فرستادن نسخهٔ اصلی</string>
+    <string name="mv2_ui_attach_original_info">اندازهٔ کامل تصویر را نگه می‌دارد.</string>
+
+    <!-- File cards -->
+    <string name="mv2_ui_file_download">دانلود %1$s</string>
+    <string name="mv2_ui_file_downloading">در حال دانلود %1$d٪</string>
+    <string name="mv2_ui_file_waiting_for">در انتظار نزدیک‌شدن %1$s</string>
+    <string name="mv2_ui_file_damaged">آسیب دیده. از %1$s بخواهید دوباره بفرستد.</string>
+    <string name="mv2_ui_file_unavailable">دیگر در دسترس نیست</string>
+    <string name="mv2_ui_file_cancel">لغو</string>
+    <string name="mv2_ui_file_cancel_title">فرستادن لغو شود؟</string>
+    <string name="mv2_ui_file_cancel_message">اگر پرونده هنوز نرسیده باشد، پس گرفته می‌شود.</string>
+    <string name="mv2_ui_file_cancel_confirm">لغو فرستادن</string>
+    <string name="mv2_ui_file_cancel_keep">نگه‌داشتن</string>
+    <string name="mv2_ui_file_storage_full">ذخیرهٔ پیام‌ها پر است</string>
+    <string name="mv2_ui_picture_title">تصویر</string>
+    <string name="mv2_ui_saved">ذخیره شد</string>
+    <string name="mv2_ui_save_failed">پرونده ذخیره نشد</string>
+
+    <!-- Thread info and actions -->
+    <string name="mv2_ui_info_title">گفت‌وگو</string>
+    <string name="mv2_ui_info_disappearing">پیام‌های ناپدیدشونده</string>
+    <string name="mv2_ui_info_read_receipts">رسید خواندن</string>
+    <string name="mv2_ui_info_read_receipts_info">هر دو شما باید روشنش کنید. به‌طور پیش‌فرض خاموش است.</string>
+    <string name="mv2_ui_info_contact">جزئیات مخاطب</string>
+    <string name="mv2_ui_info_compare">مقایسهٔ کدهای ایمنی گفت‌وگو</string>
+    <string name="mv2_ui_info_delete">پاک‌کردن گفت‌وگو</string>
+    <string name="mv2_ui_delete_title">این گفت‌وگو پاک شود؟</string>
+    <string name="mv2_ui_delete_message">هر پیام و پرونده‌ای با %1$s از این گوشی برداشته می‌شود. آنها نسخهٔ خودشان را نگه می‌دارند.</string>
+    <string name="mv2_ui_delete_confirm">پاک‌کردن</string>
+    <string name="mv2_ui_timer_off">خاموش</string>
+    <string name="mv2_ui_timer_hour">۱ ساعت</string>
+    <string name="mv2_ui_timer_day">۱ روز</string>
+    <string name="mv2_ui_timer_week">۱ هفته</string>
+    <string name="mv2_ui_timer_month">۳۰ روز</string>
+    <string name="mv2_ui_delete_message_title">این پیام پاک شود؟</string>
+
+    <!-- Settings > Privacy -->
+    <string name="mv2_ui_settings_read_receipts">رسید خواندن</string>
+    <string name="mv2_ui_settings_read_receipts_info">وقتی روشن است و طرف مقابل هم روشنش کرده، می‌بیند که پیام‌هایش را چه وقت خوانده‌اید. هر گفت‌وگو می‌تواند متفاوت باشد.</string>
+    <string name="mv2_ui_settings_autodl">دانلود خودکار پرونده‌ها</string>
+    <string name="mv2_ui_settings_autodl_info">پرونده‌های تا این اندازه، وقتی شخص در اطراف است، بدون ضربه گرفته می‌شوند. پرونده‌های بزرگ‌تر منتظر می‌مانند تا «دانلود» را بزنید. حین تماس یا پخش زنده هیچ‌چیز دانلود نمی‌شود.</string>
+    <string name="mv2_ui_autodl_never">هرگز</string>
+    <string name="mv2_ui_autodl_1">تا ۱ مگابایت</string>
+    <string name="mv2_ui_autodl_8">تا ۸ مگابایت</string>
+    <string name="mv2_ui_autodl_25">تا ۲۵ مگابایت</string>
+    <string name="mv2_ui_autodl_any">هر اندازه</string>
+</resources>

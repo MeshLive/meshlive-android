@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- User-perspective audit quick wins (2026-10-21): call end lines, Go live, missed calls, Recent accessibility. -->
+<resources>
+    <!-- Call end (CallEndText): what people read; the technical reason stays in the log. -->
+    <string name="call_end_ended">تماس پایان یافت</string>
+    <string name="call_end_dropped">تماس قطع شد: اتصال از دست رفت</string>
+    <string name="call_end_other_phone">گوشی مقابل تماس را تمام کرد</string>
+    <string name="call_end_incoming_failed">تماس ورودی وصل نشد</string>
+    <string name="call_end_messages_failed">تبادل پیام‌ها ممکن نشد. دوباره امتحان کنید.</string>
+    <string name="call_end_connect_failed">تماس وصل نشد. دوباره امتحان کنید.</string>
+    <string name="call_end_declined">تماس رد شد</string>
+    <string name="call_end_cancelled">تماس لغو شد</string>
+    <string name="call_end_no_answer">پاسخی نبود</string>
+    <string name="call_end_missed">تماس بی‌پاسخ</string>
+    <string name="call_end_caller_cancelled">تماس‌گیرنده قطع کرد</string>
+    <string name="call_end_busy">مشغول: او در تماس دیگری است. کمی بعد دوباره امتحان کنید.</string>
+    <string name="call_end_reachable">%1$s. دوباره می‌توانید تماس بگیرید.</string>
+    <string name="call_end_available">%1$s. می‌توانید تماس دیگری برقرار کنید.</string>
+    <string name="call_status_ringing">در حال زنگ‌خوردن…</string>
+    <string name="call_status_starting_video">راه‌اندازی ویدیو و صدا…</string>
+    <string name="call_status_starting_voice">راه‌اندازی تماس صوتی…</string>
+
+    <!-- Go live -->
+    <plurals name="live_end_confirm_title">
+        <item quantity="one">پخش زنده برای %d تماشاگر تمام شود؟</item>
+        <item quantity="other">پخش زنده برای %d تماشاگر تمام شود؟</item>
+    </plurals>
+    <string name="live_end_confirm_action">پایان پخش زنده</string>
+    <string name="go_live_with_title">پخش زنده</string>
+    <string name="go_live_without_title">پخش زنده بدون عنوان</string>
+    <string name="video_live_disclosure_message">پخش زندهٔ شما عمومی است. هر کسی در اطراف که MeshLive داشته باشد می‌تواند تماشا کند، و می‌تواند به افراد دورتر هم برسد.</string>
+    <string name="video_live_disclosure_confirm">شروع پخش زنده</string>
+
+    <!-- Missed calls (MissedCallNotification) -->
+    <string name="missed_call_title">تماس بی‌پاسخ</string>
+    <string name="missed_call_from">تماس بی‌پاسخ از %1$s</string>
+    <plurals name="missed_calls_from">
+        <item quantity="one">%2$d تماس بی‌پاسخ از %1$s</item>
+        <item quantity="other">%2$d تماس بی‌پاسخ از %1$s</item>
+    </plurals>
+    <plurals name="missed_calls">
+        <item quantity="one">%1$d تماس بی‌پاسخ</item>
+        <item quantity="other">%1$d تماس بی‌پاسخ</item>
+    </plurals>
+    <string name="missed_call_back">تماس دوباره</string>
+    <string name="missed_call_channel">تماس‌های بی‌پاسخ</string>
+
+    <!-- Decline a one-time-ID caller -->
+    <string name="declined_offer_block_unknown">رد شد. همهٔ تماس‌گیرنده‌های ناشناس مسدود شوند؟</string>
+
+    <!-- Recent rows (TalkBack) -->
+    <string name="recent_row_description">%1$s، %2$s. برای تماس دوباره بزنید. برای مسدودکردن نگه دارید.</string>
+    <string name="recent_stranger_row_description">%1$s، %2$s. ذخیره نشده، پس نمی‌توان به او زنگ زد.</string>
+</resources>

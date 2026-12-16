@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Audio-only live stream ("radio"), Design AL. Sentence case, short; long explanations are dialogs. -->
+<resources>
+    <!-- Settings > Features (off until the phone tests pass) -->
+    <string name="feat_audio_live">پخش زندهٔ فقط صدا</string>
+    <string name="feat_audio_live_description">فقط با صدا زنده شوید. ظرفیت بلوتوث کمتری از ویدیو مصرف می‌کند و با صفحهٔ خاموش هم پخش می‌ماند. هر کسی در اطراف که MeshLive داشته باشد می‌تواند گوش دهد و گوشی‌های کمک‌کننده می‌توانند آن را دورتر ببرند.</string>
+
+    <!-- Go live choice -->
+    <string name="go_live_choice_title">پخش زنده</string>
+    <string name="go_live_choice_video">ویدیو و صدا</string>
+    <string name="go_live_choice_audio">فقط صدا</string>
+    <string name="go_live_choice_hint">فقط صدا ظرفیت بلوتوث کمتری مصرف می‌کند و با صفحهٔ خاموش هم پخش می‌ماند.</string>
+
+    <!-- Broadcast screen -->
+    <string name="audio_live_screen_title">فقط صدا</string>
+    <string name="audio_live_back">بازگشت</string>
+    <string name="audio_live_timer_zero">0:00</string>
+    <string name="audio_live_title_label">عنوان</string>
+    <string name="audio_live_title_hint">اختیاری. هر کسی در اطراف می‌تواند بخواندش</string>
+    <string name="audio_live_quality_label">کیفیت</string>
+    <string name="audio_live_quality_voice">صدا</string>
+    <string name="audio_live_quality_low">دادهٔ کم</string>
+    <string name="audio_live_quality_music">موسیقی</string>
+    <string name="audio_live_quality_detail">%1$s: حدود %2$d کیلوبیت بر ثانیه روی هوا</string>
+    <string name="audio_live_meter_description">تراز میکروفون</string>
+    <string name="audio_live_mic_note">«بی‌صدا» سکوت می‌فرستد، اما میکروفون روشن می‌ماند. «توقف» میکروفون را خاموش می‌کند. صدایی که از قبل رفته باشد ممکن است هنوز برای شنوندگان پخش شود.</string>
+    <string name="audio_live_start">شروع</string>
+    <string name="audio_live_mute">بی‌صدا</string>
+    <string name="audio_live_unmute">باصدا</string>
+    <string name="audio_live_status_ready">آماده. هنوز کسی گوش نمی‌دهد</string>
+    <string name="audio_live_status_waiting">زنده. در انتظار شنوندگان</string>
+    <string name="audio_live_status_listeners">زنده. %1$d نفر در حال گوش‌دادن</string>
+    <string name="audio_live_status_paused">متوقف شد. میکروفون خاموش است</string>
+    <string name="audio_live_status_muted">بی‌صدا. سکوت فرستاده می‌شود</string>
+    <string name="audio_live_status_starting">در حال شروع…</string>
+    <string name="audio_live_stopped_title">پخش صدا متوقف شد</string>
+    <string name="audio_live_ok">باشه</string>
+    <string name="audio_live_permission_needed">برای پخش صدا، اجازهٔ میکروفون را بدهید.</string>
+
+    <!-- Listening screen and Watch rows -->
+    <string name="audio_live_listen_title">رادیو</string>
+    <string name="audio_live_listen_meter_description">تراز صدا</string>
+    <string name="audio_live_listen_info">هر کسی در اطراف که MeshLive داشته باشد می‌تواند گوش دهد، از جمله گوشی‌هایی که آن را بازپخش می‌کنند. تا وقتی گوش می‌دهید، هر کسی در اطراف با تجهیزات رادیویی می‌تواند گوشی شما را بشناسد. عنوان‌های کسانی که تأیید نکرده‌اید تأییدنشده است. بلندی صدا همان بلندی صدای رسانهٔ گوشی شماست.</string>
+    <string name="audio_live_listen_mute">بی‌صدا</string>
+    <string name="audio_live_listen_unmute">باصدا</string>
+    <string name="audio_live_listen_stop">توقف</string>
+    <string name="audio_live_listen_block">مسدودکردن این شخص</string>
+    <string name="audio_live_listen_blocked">مسدود شد. پخش‌های او پنهان می‌شود.</string>
+    <string name="audio_live_route_direct">مستقیم</string>
+    <string name="audio_live_route_via_one">از راه ۱ گوشی</string>
+    <string name="audio_live_route_via">از راه %1$d گوشی</string>
+    <string name="audio_live_listen_state_connecting">در حال اتصال…</string>
+    <string name="audio_live_listen_state_live">زنده</string>
+    <string name="audio_live_listen_state_reconnecting">اتصال دوباره…</string>
+    <string name="audio_live_listen_state_paused">توسط پخش‌کننده متوقف شد</string>
+    <string name="audio_live_listen_state_ended">پایان یافت</string>
+    <string name="audio_live_listen_state_muted">زنده. بی‌صدا</string>
+    <string name="audio_live_listen_name_default">رادیوی اطراف</string>
+    <string name="audio_live_row_audio_only">فقط صدا</string>
+    <string name="audio_live_row_from_further">رادیو از دورتر</string>
+    <string name="audio_live_row_nearby">رادیوی اطراف</string>
+    <string name="audio_live_row_from_seen">رادیو از %1$s</string>
+    <string name="audio_live_row_from_name">رادیو از %1$s</string>
+    <string name="audio_live_row_someone">کسی در اطراف رادیو دارد</string>
+
+    <!-- Disclosure shown before the first broadcast -->
+    <string name="audio_live_disclosure_title">در حال رفتن به زنده</string>
+    <string name="audio_live_disclosure_message">پخش زندهٔ شما عمومی است. هر کسی در اطراف که MeshLive داشته باشد می‌تواند گوش دهد و می‌تواند به افراد دورتر هم برسد. شنوندگان و هر کسی در اطراف با تجهیزات رادیویی می‌فهمند که گوشی شماست.</string>
+    <string name="audio_live_disclosure_confirm">پخش زندهٔ صوتی</string>
+
+    <!-- Notification (broadcaster; lock-screen text stays neutral) -->
+    <string name="audio_live_notification_broadcasting">در حال پخش صدا</string>
+    <string name="audio_live_notification_listening">در حال شنیدن پخش زنده</string>
+    <string name="audio_live_notification_mute">بی‌صدا</string>
+    <string name="audio_live_notification_stop">توقف</string>
+    <string name="audio_live_reminder_title">هنوز در حال پخشید</string>
+    <string name="audio_live_reminder_stopped">پخش صدا متوقف شد: کسی به یادآور جواب نداد.</string>
+    <string name="audio_live_reminder_text">پخش صدای شما هنوز روشن است. برای بازکردنش بزنید، یا متوقفش کنید.</string>
+    <string name="audio_live_switch_to_video">رفتن به ویدیو</string>
+</resources>

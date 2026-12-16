@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Experimental viewer frame age (ViewerFeatures.kt, ViewerFrameAgeController.kt, phone test T11). -->
+<resources>
+    <string name="feat_viewer_frame_age">وقتی ویدیو ثابت می‌شود هشدار بده</string>
+    <string name="feat_viewer_frame_age_description">وقتی یک پخش را تماشا می‌کنید، اگر تصویر از به‌روزرسانی ایستد یا اتصال به فرستنده قطع شود، تصویر ثابت‌شده را کم‌نور کنید و همین را نشان دهید، نه اینکه مثل زنده روی صفحه بماند. یک برچسب کوچک نشان می‌دهد آخرین تصویر چه زمانی پیش به‌روز شده. آن زمان روی همین گوشی از آخرین تصویری که رسیده شمرده می‌شود؛ تأخیرِ دوربین نیست.</string>
+
+    <string name="viewer_signal_lost">سیگنال قطع شد — در حال اتصال دوباره</string>
+    <string name="viewer_picture_stalled">تصویر ایستاد — در حال انتظار</string>
+    <string name="viewer_last_picture">آخرین تصویر %1$s پیش</string>
+    <string name="viewer_last_update">آخرین به‌روزرسانی %1$s پیش</string>
+    <string name="watch_status_signal_lost">سیگنال قطع شد</string>
+    <string name="watch_status_stalled">تصویر ایستاد</string>
+    <string name="watch_state_muted">بی‌صدا</string>
+    <string name="watch_state_camera_off">دوربین خاموش</string>
+    <string name="watch_state_muted_camera_off">دوربین خاموش، بی‌صدا</string>
+    <string name="feat_live_media_state">«بی‌صدا» و «دوربین خاموش» را به تماشاگران نشان بده</string>
+    <string name="feat_live_media_state_description">وقتی زنده هستید، به تماشاگران بگویید که میکروفون را بی‌صدا کرده‌اید یا دوربین را خاموش کرده‌اید، و همین را وقتی یک پخش‌کننده چنین می‌کند نشان دهید. هر گوشی و بازپخش‌کننده در زنجیره به این نسخه نیاز دارد، پس تا وقتی ندارند روشنش نکنید. خاموش: تماشاگران فقط سکوت را می‌شنوند یا تصویری ثابت می‌بینند.</string>
+    <string name="feat_call_bluetooth_output">هدفون بلوتوثی برای صدای تماس</string>
+    <string name="feat_call_bluetooth_output_description">هدفون یا بلندگوی بلوتوثیِ وصل‌شده را در فهرست خروجی صدای تماس پیشنهاد بده (اندروید ۱۲ و جدیدتر). صدای بلوتوث رادیویی را با خود تماس تقسیم می‌کند، پس ممکن است تماس کمتر پایدار شود. خاموش: صدای تماس فقط از بلندگوی گوشی، گوشی‌گیر یا هدفونِ سیمی استفاده می‌کند.</string>
+</resources>

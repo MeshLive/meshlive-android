@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Settings > Features for calls (CallFeatureSettings.kt, settings_features_calls.xml) and call-screen notices. -->
+<resources>
+    <string name="settings_section_features">قابلیت‌ها</string>
+    <string name="feature_benchmark_note">این یک اجرای بنچمارک است. این کلیدها فقط گزینه‌های راه‌اندازی را نشان می‌دهند و تغییر نمی‌کنند.</string>
+
+    <string name="feature_voice_calls">تماس صوتی</string>
+    <string name="feature_voice_calls_description">بدون ویدیو با کسی تماس بگیرید و وسط تماس ویدیو اضافه کنید. تماس صوتی از گوشی‌گیر پخش می‌شود. کسی که نسخهٔ قدیمی‌تری از برنامه دارد، دوربینش روشن جواب می‌دهد.</string>
+
+    <string name="feature_ringback">پخش صدای زنگ</string>
+    <string name="feature_ringback_description">وقتی گوشی طرف مقابل زنگ می‌خورد، صدای زنگ بشنوید.</string>
+
+    <string name="feature_ear_camera_pause">خاموش‌کردن دوربین کنار گوش</string>
+    <string name="feature_ear_camera_pause_description">در تماس تصویری با صدا روی گوشی‌گیر، تا وقتی گوشی کنار گوشتان است ارسال دوربین متوقف شود.</string>
+
+    <string name="feature_lock_screen_calls">نمایش تماس روی صفحهٔ قفل</string>
+    <string name="feature_lock_screen_calls_description">تماس ورودی صفحه را روشن می‌کند و روی صفحهٔ قفل ظاهر می‌شود. نام تماس‌گیرنده تا قفل را باز نکنید پنهان می‌ماند، مگر آنکه پایین‌تر اجازه دهید.</string>
+    <string name="feature_full_screen_needed">اندروید برای نمایش هشدار تماس روی صفحهٔ قفل به اجازهٔ شما نیاز دارد.</string>
+    <string name="feature_full_screen_open">بازکردن تنظیمات اندروید</string>
+    <string name="fsi_banner_text">اجازهٔ تماس ورودی تمام‌صفحه: تا گوشی قفل است یا در برنامهٔ دیگری هستید، اندروید تماس‌های MeshLive را فقط به‌شکل اعلان نشان می‌دهد.</string>
+    <string name="fsi_banner_allow">اجازه</string>
+    <string name="call_busy_declined_while_dialling">%1$s در حالی که با %2$s تماس می‌گرفتید زنگ زد. به او گفته شد مشغولید؛ تماس شما ادامه دارد.</string>
+    <string name="call_busy_declined">%1$s در حالی که شماره می‌گرفتید زنگ زد. به او گفته شد مشغولید.</string>
+
+    <string name="feature_call_notifications">دکمه‌های تماس در اعلان‌ها</string>
+    <string name="feature_call_notifications_description">تماس‌های ورودی و در جریان، دکمه‌های «پاسخ»، «رد» و «قطع» را در اعلان نشان می‌دهند.</string>
+
+    <string name="feature_lock_screen_names">نمایش نام‌ها روی صفحهٔ قفل</string>
+    <string name="feature_lock_screen_names_description">خاموش: گوشی قفل‌شده فقط «تماس ورودی» را نشان می‌دهد. هر کس بتواند صفحه‌تان را ببیند، نامی که اینجا نشان داده می‌شود را می‌خواند.</string>
+
+    <string name="feature_messages">گفت‌وگوها (آزمایشی)</string>
+    <string name="feature_messages_description">به یک مخاطب پیام، پیام صوتی و عکس بفرستید. وقتی گوشی‌هایتان نزدیک هم باشند تحویل داده می‌شوند.</string>
+
+    <string name="feature_auto_sync">ارسال خودکار گفت‌وگوها</string>
+    <string name="feature_auto_sync_description">وقتی مخاطبی در برد پیدا شد، پیام‌های در انتظار را بدون یک ضربه بفرستید و بگیرید. به «گفت‌وگوها» نیاز دارد.</string>
+
+    <string name="feature_names">نام‌ها و عنوان پخش</string>
+    <string name="feature_names_description">به شناسه‌تان نامی اختیاری و به پخش زنده‌تان عنوانی اضافه کنید. عنوان پخش را هر کسی در اطراف، پیش از پیوستن، می‌تواند ببیند.</string>
+
+    <!-- Call screen -->
+    <string name="call_peer_no_voice">برنامهٔ %1$s تماس صوتی را پشتیبانی نمی‌کند، پس دوربینش را روشن کرد. شما هم می‌توانید ویدیوی خود را روشن کنید.</string>
+    <string name="call_name_hidden_locked">تماس رمزگذاری‌شده</string>
+    <string name="call_name_hidden_locked_hint">برای دیدن اینکه چه کسی زنگ می‌زند، قفل را باز کنید.</string>
+    <string name="call_incoming_lookalike">نام به %1$s شبیه است، اما این گوشی به‌عنوان آن مخاطب تأیید نشده. پیش از هم‌رسانی هر چیز خصوصی، حضوری با او چک کنید.</string>
+    <!-- Hold Mute to talk (TalkBack) -->
+    <string name="call_talk_action">صحبت</string>
+    <string name="call_muted_again">بی‌صدا</string>
+    <string name="call_unmute_description">میکروفون را روشن کنید. برای حرف‌زدن تا وقتی نگه داشته‌اید، بزنید و نگه دارید. با صفحه‌خوان، کنش «صحبت» را برای شروع و توقف حرف‌زدن به کار ببرید.</string>
+    <string name="call_mute_description">بی‌صداکردن میکروفون</string>
+</resources>

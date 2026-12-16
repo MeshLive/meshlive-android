@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Step-by-step first run (2026-10-17 redesign): one idea per screen, plain words. -->
+<resources>
+    <string name="ob_next">بعدی</string>
+    <string name="ob_skip">رد کردن</string>
+    <string name="ob_not_now">فعلاً نه</string>
+    <string name="ob_start">شروع</string>
+    <string name="ob_allow">اجازه</string>
+    <string name="ob_page_of">گام %1$d از %2$d</string>
+
+    <string name="ob_welcome_title">با افراد اطراف تماس بگیرید و زنده بروید</string>
+    <string name="ob_welcome_mesh">گوشی‌های اطراف می‌توانند به دست‌به‌دست‌رساندن پخش‌های زنده کمک کنند و دامنه‌شان را بیشتر کنند.</string>
+    <string name="ob_welcome_text">تماس و پخش زنده روی بلوتوث. نه اینترنت لازم است نه حساب.</string>
+
+    <string name="ob_how_title">چه کارهایی می‌توانید بکنید</string>
+    <string name="ob_how_call_title">با افراد اطراف تماس بگیرید</string>
+    <string name="ob_how_call_text">صوتی یا تصویری، رمزگذاری‌شده از سر تا سر.</string>
+    <string name="ob_how_live_title">زنده بروید</string>
+    <string name="ob_how_live_text">ویدیو یا صدا را با همهٔ اطرافیان هم‌رسانی کنید.</string>
+    <string name="ob_how_relay_title">دورتر برسید</string>
+    <string name="ob_how_relay_text">گوشی‌های دیگر می‌توانند تماس‌ها و ویدیو را دست‌به‌دست برسانند.</string>
+    <string name="ob_how_private_title">بدون حساب</string>
+    <string name="ob_how_private_text">هیچ‌چیز از سرور رد نمی‌شود.</string>
+
+    <string name="ob_perm_title">اجازهٔ دسترسی</string>
+    <string name="ob_perm_text">بعداً می‌توانید این را در تنظیمات اندروید تغییر دهید.</string>
+    <string name="ob_perm_nearby_title">دستگاه‌های اطراف</string>
+    <string name="ob_perm_nearby_text">MeshLive برای پیدا و وصل‌شدن به افراد اطراف از بلوتوث استفاده می‌کند.</string>
+    <string name="ob_perm_location_title">موقعیت مکانی</string>
+    <string name="ob_perm_location_text">اندرویدهای قدیمی برای بلوتوث این را لازم دارند. MeshLive هرگز موقعیت شما را نمی‌خواند.</string>
+    <string name="ob_perm_camera_title">دوربین</string>
+    <string name="ob_perm_camera_text">برای تماس تصویری و پخش زنده.</string>
+    <string name="ob_perm_mic_title">میکروفون</string>
+    <string name="ob_perm_mic_text">برای تماس‌ها و صدای زنده.</string>
+    <string name="ob_perm_notif_title">اعلان‌ها</string>
+    <string name="ob_perm_notif_text">تا وقتی کسی زنگ می‌زند گوشی‌تان صدا بدهد.</string>
+    <string name="ob_perm_allowed">اجازه داده شد</string>
+    <string name="ob_perm_missing">هنوز اجازه داده نشده</string>
+
+    <string name="ob_name_title">نام گوشی‌تان را پنهان کنید</string>
+    <string name="ob_name_text">دستگاه‌های اطراف به‌جای نام واقعی، گوشی شما را «گوشی» می‌بینند. این همچنین به مک‌ها و رایانه‌های شخصی اجازه می‌دهد بی‌پرسشِ جفت‌شدن با شما تماس بگیرند. سایر دستگاه‌های بلوتوثی (مثل هدفون‌ها) هم «گوشی» را می‌بینند. هر زمان بخواهید می‌توانید در تنظیمات &gt; حریم خصوصی تغییرش دهید.</string>
+    <string name="ob_name_hide">پنهان‌کردن نام</string>
+    <string name="ob_name_keep">نامم بماند</string>
+
+    <string name="ob_bg_title">با صفحهٔ خاموش کار کند</string>
+    <string name="ob_bg_text">می‌گذارد تماس‌ها زنگ بزنند و ویدیو با صفحهٔ خاموش ادامه یابد.</string>
+    <string name="ob_bg_allowed">انجام شد. MeshLive می‌تواند با صفحهٔ خاموش کار خود را ادامه دهد.</string>
+    <string name="ob_bg_declined">اجازه داده نشد. بعداً می‌توانید در تنظیمات تغییرش دهید.</string>
+
+    <string name="ob_ready_title">همه‌چیز آماده است</string>
+    <string name="ob_ready_text">برای تماس: هر دو MeshLive را باز کنید، در حدود ۲۰ متر هم بمانید، و او را در «تماس‌ها» بزنید.</string>
+</resources>

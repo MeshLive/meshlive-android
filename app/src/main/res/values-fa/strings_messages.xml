@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Messages (store-and-forward, direct neighbours only): MessagesActivity and its notification. -->
+<resources>
+    <string name="messages_title">پیام‌ها</string>
+    <string name="messages_back">بازگشت</string>
+    <string name="messages_intro">رمزگذاری‌شده از سر تا سر برای یک مخاطب؛ فقط گوشی همان مخاطب می‌تواند بازشان کند. برای جابه‌جایی پیام‌ها، در هر دو گوشی «تماس» را باز کنید، شخص را بزنید و «تبادل پیام‌ها» را انتخاب کنید. پیام‌ها پس از پایان عمرشان منقضی می‌شوند.</string>
+    <string name="messages_intro_auto">وقتی مخاطبی در برد بیاید، پیام‌ها خودشان هم جابه‌جا می‌شوند (همگام‌سازی خودکار پیام‌ها).</string>
+    <string name="messages_starting">بازکردن پیام‌های شما…</string>
+    <string name="messages_could_not_start">پیام‌ها شروع نشد: %1$s</string>
+
+    <string name="messages_section_card">کارت مخاطبی شما</string>
+    <string name="messages_copy_card">کارت من را کپی کن</string>
+    <string name="messages_add_contact">افزودن مخاطب</string>
+    <string name="messages_section_pending">کارت‌های دریافتی در اطراف</string>
+    <string name="messages_pending_row">%1$s\nکد ایمنی گفت‌وگو %2$s</string>
+    <string name="messages_accept">پذیرفتن</string>
+    <string name="messages_ignore">چشم‌پوشی</string>
+    <string name="messages_none">هیچ</string>
+
+    <string name="messages_section_write">نوشتن</string>
+    <string name="messages_write_to">به</string>
+    <string name="messages_no_contacts">هنوز مخاطبی نیست</string>
+    <string name="messages_hint">پیام</string>
+    <string name="messages_attach_photo">پیوست عکس</string>
+    <string name="messages_record">ضبط پیام صوتی</string>
+    <string name="messages_stop_recording">توقف ضبط</string>
+    <string name="messages_recording">در حال ضبط (تا ۲ دقیقه)…</string>
+    <string name="messages_recording_blocked">تماسی میکروفون را در اختیار دارد. تماس را تمام کنید، بعد پیام صوتی‌تان را ضبط کنید.</string>
+    <string name="messages_recording_failed">ضبط ناموفق بود: %1$s</string>
+    <string name="messages_voice_attached">پیام صوتی پیوست شد (%1$d ثانیه، %2$d کیلوبایت)</string>
+    <string name="messages_photo_attached">عکس پیوست شد (%1$d کیلوبایت)</string>
+    <string name="messages_photo_failed">عکس پیوست نشد: %1$s</string>
+    <string name="messages_lifetime">طول عمر</string>
+    <string name="messages_send">فرستادن</string>
+    <string name="messages_queued">به صف رفت. در تبادل پیام بعدی جابه‌جا می‌شود.</string>
+    <string name="messages_not_sent">فرستاده نشد: %1$s</string>
+    <string name="messages_add_first">اول مخاطبی بیفزایید یا بپذیرید</string>
+    <string name="messages_write_something">پیامی بنویسید یا چیزی پیوست کنید</string>
+
+    <string name="messages_section_inbox">صندوق ورودی</string>
+    <string name="messages_section_inbox_unread">صندوق ورودی · %1$d تازه</string>
+    <string name="messages_section_sent">فرستاده‌شده</string>
+    <string name="messages_inbox_empty">هنوز پیامی نیست</string>
+    <string name="messages_sent_empty">هیچی فرستاده نشده</string>
+    <string name="messages_row_from">از %1$s · %2$s</string>
+    <string name="messages_row_to">به %1$s · %2$s · %3$s</string>
+    <string name="messages_new">تازه</string>
+    <string name="messages_kind_voice">پیام صوتی (%1$d کیلوبایت) · برای پخش بزنید</string>
+    <string name="messages_kind_photo">عکس (%1$d کیلوبایت) · برای دیدن بزنید</string>
+    <string name="messages_kind_other">%1$s (%2$d بایت)</string>
+    <string name="messages_status_waiting">در انتظار پیوند</string>
+    <string name="messages_status_attempt">در انتظار پیوند (کوشش %1$d از %2$d)</string>
+    <string name="messages_status_failed_attempts">بعد از %1$d کوشش تحویل نشد · «تماس» را باز کنید و با «تبادل» دوباره امتحان کنید</string>
+    <string name="messages_status_courier">نزد یک پیک</string>
+    <string name="messages_status_handed">روی گوشی او</string>
+    <string name="messages_status_delivered">تحویل شد</string>
+    <string name="messages_status_damaged">ناموفق (نسخهٔ ذخیره آسیب دیده) · دوباره بفرستید</string>
+    <string name="messages_status_expired">منقضی یا حذف شد</string>
+    <string name="messages_delete_prompt">این پیام از این گوشی پاک شود؟</string>
+    <string name="messages_delete">پاک‌کردن</string>
+    <string name="messages_storage">ذخیره‌سازی: خروجی %1$d کیلوبایت، ورودی %2$d کیلوبایت، حمل‌شده %3$d کیلوبایت</string>
+    <string name="messages_close">بستن</string>
+    <string name="messages_cannot_play">پخش نمی‌شود: %1$s</string>
+
+    <string name="messages_card_copied_title">کارت مخاطبی شما (کپی شد)</string>
+    <string name="messages_card_copied_body">%1$s\n\nاین متن را حضوری به مخاطب بدهید (مثلاً به‌صورت کد QR) یا با «تبادل پیام‌ها» روی پیوند رمزگذاری‌شده کارت‌ها را رد و بدل کنید. شناسهٔ شما: %2$s\n\nکد ایمنی گفت‌وگوی شما: %3$s\nآن را حضوری با کدی که مخاطب برای شما می‌بیند مقایسه کنید.</string>
+    <string name="messages_add_title">افزودن مخاطب از متن کارت</string>
+    <string name="messages_card_hint">BCC1:…</string>
+    <string name="messages_name_hint">نام</string>
+    <string name="messages_add_done">مخاطب اضافه شد</string>
+    <string name="messages_add_failed">کارت افزوده نشد: %1$s</string>
+    <string name="messages_accept_title">%1$s پذیرفته شود؟</string>
+    <string name="messages_accept_body">این کارت روی پیوندی رمزگذاری‌شده از آن گوشی رسیده. فقط وقتی بپذیرید که می‌دانید چه کسی است.\n\nکد ایمنی گفت‌وگو: %1$s\nاز او بخواهید کد ایمنی گفت‌وگوی خود را از صفحهٔ پیام‌هایش بخواند (کارت من را کپی کن) و مطابقتش را چک کنید.</string>
+    <string name="messages_accept_opened">%1$d پیام در انتظار باز شد</string>
+    <string name="messages_accept_failed">پذیرفته نشد: %1$s</string>
+    <string name="messages_key_reset_title">بازنشانی کلید پیام</string>
+    <string name="messages_key_reset_body">کلید پیام این گوشی از دست رفت و کلید تازه‌ای ساخته شد. پیام‌هایی که به کارت قبلی‌تان فرستاده شده باز نمی‌شوند. کارت تازه‌تان را به مخاطبانتان بدهید (کارت من را کپی کن) یا دوباره با آن‌ها پیام رد و بدل کنید.</string>
+    <string name="messages_ok">باشه</string>
+    <string name="messages_cancel">لغو</string>
+
+    <!-- Notification: never shows message content, and never the sender unless the user allowed names on the lock screen. -->
+    <string name="messages_channel_name">پیام‌ها</string>
+    <string name="messages_channel_description">هشدارهای بی‌صدا برای پیام‌های تازه. محتوای پیام هرگز نشان داده نمی‌شود.</string>
+    <string name="messages_notification_title">پیام‌ها</string>
+    <plurals name="messages_notification_text">
+        <item quantity="one">%1$d پیام تازه</item>
+        <item quantity="other">%1$d پیام تازه</item>
+    </plurals>
+    <string name="messages_toast_new">%1$d پیام تازه</string>
+</resources>

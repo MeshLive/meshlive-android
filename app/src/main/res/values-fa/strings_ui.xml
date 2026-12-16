@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added by the UI redesign (navigation, settings pages, labels). Sentence case, short. -->
+<resources>
+    <string name="badge_live">زنده</string>
+    <string name="action_go_live">پخش زنده</string>
+    <string name="info_more">اطلاعات بیشتر</string>
+    <string name="info_close">فهمیدم</string>
+
+    <string name="nav_live">زنده</string>
+    <string name="nav_calls">تماس‌ها</string>
+    <string name="nav_contacts">مخاطبین</string>
+
+    <string name="live_nearby_title">زنده در اطراف</string>
+    <string name="calls_title">تماس‌ها</string>
+    <string name="people_someone_nearby">کسی در اطراف</string>
+    <string name="stream_row_someone_live">کسی در اطراف زنده است</string>
+    <string name="stream_row_name_live">%1$s زنده است</string>
+    <string name="people_voice_call_generic">تماس صوتی</string>
+    <string name="people_video_call_generic">تماس تصویری</string>
+
+    <string name="settings_row_video">کیفیت ویدیو</string>
+    <string name="settings_video_auto">خودکار</string>
+    <string name="settings_video_manual">دستی</string>
+    <string name="settings_video_title">ویدیو و تماس‌ها</string>
+    <string name="settings_privacy_advanced_title">حریم خصوصی پیشرفته</string>
+    <string name="settings_details">جزئیات</string>
+    <string name="settings_privacy_title">حریم خصوصی</string>
+    <string name="settings_calls_title">تماس‌ها</string>
+    <string name="settings_share_title">هم‌رسانی برنامه در اطراف</string>
+    <string name="settings_section_about">درباره و به‌روزرسانی‌ها</string>
+    <string name="settings_name_not_set">تنظیم نشده</string>
+    <string name="settings_experiments_title">آزمایش‌ها</string>
+    <string name="nav_settings">تنظیمات</string>
+
+    <string name="status_ready">آماده</string>
+    <string name="status_bluetooth_off">بلوتوث خاموش</string>
+    <string name="status_bluetooth_unavailable">بدون بلوتوث</string>
+    <string name="status_permissions">نیازمند اجازه</string>
+    <string name="status_hidden">پنهان</string>
+    <string name="status_battery_saver">بازپخش متوقف شد</string>
+    <string name="status_hot">گوشی داغ است</string>
+    <string name="status_sheet_title">وضعیت</string>
+    <string name="status_row_bluetooth">بلوتوث</string>
+    <string name="status_row_calls">اجازهٔ تماس</string>
+    <string name="status_row_relay">بازپخش ویدیو برای دیگران</string>
+    <string name="status_row_battery">باتری و دما</string>
+    <string name="status_on">روشن</string>
+    <string name="status_off">خاموش</string>
+    <string name="status_value_hidden">برای تماس‌های اطراف در دسترس نیست</string>
+    <string name="status_value_needs_permission">اجازه لازم دارد</string>
+    <string name="status_value_unavailable">در دسترس نیست</string>
+    <string name="status_value_relay_paused">برای ذخیرهٔ باتری متوقف شد</string>
+    <string name="status_battery_line">%1$s · %2$s</string>
+    <string name="badge_paused">متوقف</string>
+    <string name="live_control_pause">توقف</string>
+    <string name="live_control_resume">ادامه</string>
+    <string name="live_control_flip">چرخش دوربین</string>
+    <string name="action_end_live_short">پایان</string>
+    <string name="broadcast_title_idle">آمادهٔ پخش زنده</string>
+    <string name="broadcast_title_live">زنده‌اید</string>
+    <string name="broadcast_title_relay">بازپخش</string>
+    <string name="watch_title_live">پخش زنده</string>
+    <string name="live_viewers_count">%1$d نفر در تماشا</string>
+    <string name="calls_nearby">اطراف</string>
+    <string name="calls_recent">اخیر</string>
+    <string name="contacts_nearby_now">همین حالا در اطراف</string>
+    <string name="contact_sheet_voice">تماس صوتی</string>
+    <string name="contact_sheet_video">تماس تصویری</string>
+    <string name="status_ready_description">وضعیت: آماده</string>
+    <string name="verify_seg_scan">کد او را اسکن کنید</string>
+    <string name="verify_seg_show">کدم را نشان بده</string>
+    <string name="advanced_section_manual">ویدیوی دستی</string>
+    <string name="live_control_mute">بی‌صدا</string>
+    <string name="live_control_unmute">باصدا</string>
+    <string name="live_control_camera_off">دوربین خاموش</string>
+    <string name="live_control_camera_on">دوربین روشن</string>
+    <string name="call_output_title">خروجی صدا</string>
+    <string name="call_output_selected">انتخاب‌شده</string>
+</resources>

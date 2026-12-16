@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Design QL revision 2: consent at the scan, a plain result and Call now (VerifyContactActivity, ql_consent_ui). -->
+<resources>
+    <string name="ql_consent_checkbox">بگذارید گوشی %1$s گوشی شما را در اطراف بشناسد</string>
+    <string name="ql_consent_line">آنگاه می‌توانید از «مخاطبین» با هم تماس بگیرید. برای ناشناس‌ماندن خاموشش کنید؛ همچنان می‌توانید از «اطراف» تماس بگیرید.</string>
+    <string name="ql_result_recognised">%1$s اضافه شد. وقتی نزدیک شماست می‌توانید از «مخاطبین» با او تماس بگیرید.</string>
+    <string name="ql_result_declined">%1$s اضافه شد. شناساییِ اطراف خاموش است. برای تماس، یکدیگر را در «اطراف» پیدا کنید.</string>
+    <string name="ql_result_not_finished">%1$s اضافه شد، اما گوشی‌هایتان شناساییدن یکدیگر را تمام نکرد. کدهای یکدیگر را دوباره اسکن کنید، یا یک‌بار از «اطراف» تماس بگیرید.</string>
+    <string name="ql_result_one_scan">کدتان را به او نشان دهید تا از «مخاطبین» با هم تماس بگیرید.</string>
+    <string name="ql_call_now">همین حالا تماس بگیر</string>
+    <string name="ql_visibility_off_warning">مخاطبان برای پیداکردن شما در اطراف، باید با شما تماس بگیرند یا کدتان را دوباره اسکن کنند.</string>
+</resources>

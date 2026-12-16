@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="report_action">گزارش</string>
+    <string name="hide_livestream">پنهان‌کردن این پخش زنده</string>
+    <string name="report_done">روی این گوشی مسدود و پنهان شد.</string>
+    <string name="report_tell_meshlive">به MeshLive بگویید</string>
+    <string name="contact_us">تماس با ما</string>
+    <string name="contact_us_subtitle">پرسش‌ها، مشکل‌ها یا نگرانی‌های ایمنی</string>
+    <string name="contact_email" translatable="false">meshlive.dev@gmail.com</string>
+</resources>
